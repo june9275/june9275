@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://june9275.github.io/sitemap.xml
