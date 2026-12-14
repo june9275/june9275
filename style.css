@@ -38,6 +38,8 @@ table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px;
 th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: left; }
 th { font-weight: 600; background: #fafafa; }
 .note { color: var(--muted); font-size: 14px; }
+.topic-link { margin: 0 0 16px; font-size: 15px; }
+.topic-link a { font-weight: 600; }
 footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 .partner { border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin: 24px 0; }
 .partner strong { display: block; margin-bottom: 6px; }
