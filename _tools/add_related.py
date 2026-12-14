@@ -22,7 +22,8 @@ CATEGORIES = {
     "C": ["protein", "chicken-breast", "konjac-salad"],
     "D": ["air-fryer", "airfryer-liner", "electric-kettle", "capsule-coffee-machine",
           "party-pot-grill", "kitchen-consumables", "kitchen-shelf", "food-container",
-          "kimchi-container", "mealprep-container", "lunch-box", "tumbler", "kitchen-scale"],
+          "kimchi-container", "mealprep-container", "lunch-box", "tumbler", "kitchen-scale",
+          "wine-opener"],
     "E": ["drawer-organizer", "compression-bag", "drying-rack", "laundry-detergent", "indoor-slipper"],
     "F": ["humidifier", "humidifier-care", "steam-humidifier", "mini-humidifier", "dehumidifier",
           "heater", "air-purifier", "electric-blanket-13", "electric-blanket-care",
@@ -30,9 +31,9 @@ CATEGORIES = {
     "G": ["mop", "vacuum-filter", "robot-vacuum-parts", "air-duster", "car-vacuum", "shower-filter"],
     "H": ["dog-pee-pad", "dog-bed-stairs", "dog-winter-coat", "cat-litter"],
     "I": ["camping-lantern", "camp-heater", "winter-hiking-gear", "fishing-winter-gear",
-          "golf-winter-gear", "winter-running", "car-frost"],
+          "golf-winter-gear", "winter-running", "car-frost", "men-winter-thermal"],
     "J": ["power-bank", "wireless-charger", "smartwatch", "wireless-keyboard-mouse",
-          "monitor-stand", "car-charger"],
+          "monitor-stand", "car-charger", "laptop-stand"],
     "K": ["eye-massager", "foot-massager", "hair-styler", "blood-pressure-monitor", "hand-cream"],
     "L": ["baby-bathtub", "baby-thermal-underwear", "play-mat"],
 }
@@ -55,6 +56,9 @@ HAND_PICKED = {
     "cat-litter": ["dog-pee-pad", "dog-bed-stairs", "dog-winter-coat"],
     "dog-bed-stairs": ["dog-pee-pad", "dog-winter-coat", "cat-litter"],
     "dog-winter-coat": ["dog-pee-pad", "dog-bed-stairs", "cat-litter"],
+    "men-winter-thermal": ["winter-running", "winter-hiking-gear", "baby-thermal-underwear"],
+    "laptop-stand": ["monitor-stand", "wireless-keyboard-mouse", "wireless-charger"],
+    "wine-opener": ["party-pot-grill", "capsule-coffee-machine", "food-container"],
 }
 
 
