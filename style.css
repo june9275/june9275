@@ -41,3 +41,15 @@ th { font-weight: 600; background: #fafafa; }
 footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 .partner { border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin: 24px 0; }
 .partner strong { display: block; margin-bottom: 6px; }
+.summary {
+  background: #f6f7f9; border: 1px solid var(--line); border-left: 3px solid var(--accent);
+  border-radius: 8px; padding: 14px 18px; margin: 20px 0; font-size: 16px;
+}
+.summary > strong { display: block; margin-bottom: 6px; }
+.summary ol { margin: 0; padding-left: 20px; }
+.summary li { margin-bottom: 6px; }
+.summary li:last-child { margin-bottom: 0; }
+.related { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); }
+.related h2 { font-size: 18px; margin: 0 0 8px; }
+.related ul { margin: 0; padding-left: 20px; }
+.related li { margin-bottom: 6px; }
