@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>단가 계산기 — 장당·개당 얼마인지 바로 계산 | 준의 생활 장비 노트</title>
+<meta name="description" content="가격과 수량만 넣으면 장당·개당·g당·ml당 단가가 바로 나옵니다. 하루 사용량을 넣으면 월(30일)·연(365일) 비용까지, 두 제품을 넣으면 어느 쪽이 연에 얼마 더 싼지까지 계산합니다.">
+<link rel="canonical" href="https://junegear.com/tools/unit-cost.html">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/rss+xml" title="준의 생활 장비 노트" href="https://junegear.com/feed.xml">
+<meta name="naver-site-verification" content="1d2b0e669c86fdebeb286eeb581c755a3676d46c">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D7ZN1CS648"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-D7ZN1CS648');
+</script>
+<style>
+  .calc { margin: 24px 0 8px; }
+  .calc fieldset {
+    border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px; margin: 0 0 14px; min-width: 0;
+  }
+  .calc legend { font-weight: 600; font-size: 15px; padding: 0 6px; color: var(--ink); }
+  .field { margin-bottom: 12px; }
+  .field:last-child { margin-bottom: 0; }
+  .field label { display: block; font-size: 14px; color: var(--muted); margin-bottom: 6px; }
+  .field input, .field select {
+    width: 100%; font-size: 20px; line-height: 1.2; padding: 13px 14px;
+    min-height: 54px; border: 1px solid #cfd4dc; border-radius: 8px;
+    background: #fff; color: var(--ink); font-family: inherit;
+  }
+  .field input:focus, .field select:focus {
+    outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent);
+  }
+  .field input::placeholder { color: #a4abb6; font-size: 17px; }
+  .row { display: flex; gap: 10px; }
+  .row .field { flex: 1 1 auto; min-width: 0; }
+  .row .field.unit { flex: 0 0 104px; }
+  .suffix-wrap { position: relative; }
+  .suffix-wrap input { padding-right: 58px; }
+  .suffix {
+    position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
+    color: var(--muted); font-size: 16px; pointer-events: none;
+  }
+  .opt { font-weight: 400; color: var(--muted); font-size: 13px; }
+  .results {
+    margin: 22px 0 0; padding: 18px; border: 1px solid var(--line);
+    border-radius: 12px; background: #f8fafc;
+  }
+  .res-block + .res-block { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .res-label { margin: 0 0 2px; color: var(--muted); font-size: 14px; }
+  .res-value {
+    margin: 0; font-weight: 700; letter-spacing: -0.5px; line-height: 1.25;
+    font-size: clamp(26px, 7.5vw, 34px); word-break: break-all;
+  }
+  .res-costs { margin: 10px 0 0; font-size: 16px; }
+  .res-costs p { margin: 0 0 4px; }
+  .res-costs strong { font-size: 19px; }
+  .compare {
+    margin: 18px 0 0; padding: 14px 16px; background: #fff;
+    border: 1px solid var(--line); border-left: 3px solid var(--accent);
+    border-radius: 8px; font-size: 16px;
+  }
+  .compare strong { display: block; }
+  .compare span { display: block; margin-top: 4px; font-size: 14px; color: var(--muted); }
+  .unit-note {
+    margin: 10px 0 0; padding: 10px 12px; background: #fff;
+    border: 1px solid var(--line); border-radius: 8px;
+    font-size: 14px; color: #8a4b00;
+  }
+  .formula { margin: 18px 0 0; font-size: 13px; line-height: 1.7; color: var(--muted); }
+  .formula p { margin: 0 0 2px; }
+  .formula code {
+    font-family: inherit; background: #eef1f5; border-radius: 4px;
+    padding: 1px 5px; color: #3b4250; word-break: keep-all;
+  }
+  .calc-hint { font-size: 15px; color: var(--muted); margin: 0 0 4px; }
+  @media (min-width: 560px) {
+    .legend-wide { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">준의 생활 장비 노트</a>
+  <p class="tag">가전·살림·운동 장비, 살 때 확인할 것들</p>
+</header>
+<main>
+<article>
+  <h1>단가 계산기 — 장당·개당 얼마인지 바로 계산</h1>
+  <p class="note">2026-12-14</p>
+
+  <p>"12,900원에 400장"과 "5,400원에 100장" 중 어느 쪽이 싼지는 총액으로는 알 수 없습니다. 가격을 수량으로 나눈 <strong>단가</strong>로 바꿔야 보입니다. 이 페이지는 그 나눗셈을 대신 해 주는 계산기입니다.</p>
+  <p>하루에 얼마나 쓰는지 넣으면 월·연 비용으로 바뀌고, 두 제품을 넣으면 어느 쪽이 연에 얼마 더 싼지까지 나옵니다. 단가로 비교하는 실제 예는 <a href="../posts/2026-12-14-dog-pee-pad.html">배변패드 장당 단가 글</a>과 <a href="../posts/2026-12-14-wine-opener.html">와인 750ml를 125ml 잔으로 나누는 글</a>에서 숫자로 다뤘습니다.</p>
+
+  <h2>계산해 보기</h2>
+  <p class="calc-hint">가격과 수량만 넣으면 됩니다. 나머지 칸은 비워도 결과가 나옵니다.</p>
+
+  <div class="calc">
+    <fieldset>
+      <legend>제품 A</legend>
+      <div class="field">
+        <label for="a-price">가격 (원)</label>
+        <input type="text" id="a-price" inputmode="numeric" autocomplete="off" placeholder="예: 12,900">
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="a-qty">수량</label>
+          <input type="text" id="a-qty" inputmode="decimal" autocomplete="off" placeholder="예: 400">
+        </div>
+        <div class="field unit">
+          <label for="a-unit">단위</label>
+          <select id="a-unit">
+            <option value="장">장</option>
+            <option value="개">개</option>
+            <option value="g">g</option>
+            <option value="ml">ml</option>
+          </select>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>제품 B <span class="opt">(선택 · 비교할 때만)</span></legend>
+      <div class="field">
+        <label for="b-price">가격 (원)</label>
+        <input type="text" id="b-price" inputmode="numeric" autocomplete="off" placeholder="예: 5,400">
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="b-qty">수량</label>
+          <input type="text" id="b-qty" inputmode="decimal" autocomplete="off" placeholder="예: 100">
+        </div>
+        <div class="field unit">
+          <label for="b-unit">단위</label>
+          <select id="b-unit">
+            <option value="장">장</option>
+            <option value="개">개</option>
+            <option value="g">g</option>
+            <option value="ml">ml</option>
+          </select>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>하루 사용량 <span class="opt">(선택 · 월·연 비용)</span></legend>
+      <div class="field">
+        <label for="daily">A 기준으로 하루에 쓰는 양</label>
+        <div class="suffix-wrap">
+          <input type="text" id="daily" inputmode="decimal" autocomplete="off" placeholder="예: 2">
+          <span class="suffix" id="daily-unit" aria-hidden="true">장</span>
+        </div>
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="results" id="results" aria-live="polite" aria-atomic="true">
+    <div class="res-block">
+      <p class="res-label">제품 A 단가</p>
+      <p class="res-value" id="out-a-unit">—</p>
+      <div class="res-costs" id="out-a-costs" hidden>
+        <p>하루 <span id="out-a-daily">0</span><span id="out-a-unit-name">장</span> 기준</p>
+        <p>월 비용(30일) <strong id="out-a-month">—</strong></p>
+        <p>연 비용(365일) <strong id="out-a-year">—</strong></p>
+      </div>
+    </div>
+
+    <div class="res-block" id="block-b" hidden>
+      <p class="res-label">제품 B 단가</p>
+      <p class="res-value" id="out-b-unit">—</p>
+      <div class="res-costs" id="out-b-costs" hidden>
+        <p>하루 <span id="out-b-daily">0</span><span id="out-b-unit-name">장</span> 기준</p>
+        <p>월 비용(30일) <strong id="out-b-month">—</strong></p>
+        <p>연 비용(365일) <strong id="out-b-year">—</strong></p>
+      </div>
+    </div>
+
+    <div class="compare" id="compare" hidden>
+      <strong id="compare-text"></strong>
+      <span id="compare-sub"></span>
+    </div>
+    <p class="unit-note" id="unit-note" hidden></p>
+  </div>
+
+  <div class="formula">
+    <p>단가 = 가격 ÷ 수량</p>
+    <p>월 비용 = 단가 × 하루 사용량 × 30일</p>
+    <p>연 비용 = 단가 × 하루 사용량 × 365일</p>
+    <p>30일·365일은 가정한 값입니다. 배송비·부가세·할인은 계산에 들어가지 않습니다.</p>
+  </div>
+
+  <h2>이 계산기가 하는 일과 하지 않는 일</h2>
+  <ul>
+    <li>입력한 가격과 수량만 나눠서 단가와 월·연 비용으로 바꿉니다.</li>
+    <li>배송비·부가세·쿠폰·카드 할인은 반영하지 않습니다. 실제 결제 금액과 다를 수 있습니다.</li>
+    <li>월 비용은 30일, 연 비용은 365일로 단순 환산한 값입니다.</li>
+    <li>단가가 같아도 평량(g)·소재·두께가 다르면 같은 성능이 아닙니다. 단가는 가격 비교의 출발점으로만 쓰세요.</li>
+    <li>계산은 브라우저 안에서만 이루어지고, 입력값은 어디에도 저장되거나 전송되지 않습니다.</li>
+  </ul>
+</article>
+</main>
+<footer>
+  <p>준의 생활 장비 노트 · <a href="../">글 목록</a> · <a href="../contact.html">문의</a> · <a href="../privacy.html">개인정보처리방침</a></p>
+</footer>
+<script>
+(function () {
+  'use strict';
+
+  var aPrice = document.getElementById('a-price');
+  var aQty = document.getElementById('a-qty');
+  var aUnit = document.getElementById('a-unit');
+  var bPrice = document.getElementById('b-price');
+  var bQty = document.getElementById('b-qty');
+  var bUnit = document.getElementById('b-unit');
+  var dailyInput = document.getElementById('daily');
+  var dailyUnitLabel = document.getElementById('daily-unit');
+
+  var outAUnit = document.getElementById('out-a-unit');
+  var outACosts = document.getElementById('out-a-costs');
+  var outADaily = document.getElementById('out-a-daily');
+  var outAUnitName = document.getElementById('out-a-unit-name');
+  var outAMonth = document.getElementById('out-a-month');
+  var outAYear = document.getElementById('out-a-year');
+
+  var blockB = document.getElementById('block-b');
+  var outBUnit = document.getElementById('out-b-unit');
+  var outBCosts = document.getElementById('out-b-costs');
+  var outBDaily = document.getElementById('out-b-daily');
+  var outBUnitName = document.getElementById('out-b-unit-name');
+  var outBMonth = document.getElementById('out-b-month');
+  var outBYear = document.getElementById('out-b-year');
+
+  var compare = document.getElementById('compare');
+  var compareText = document.getElementById('compare-text');
+  var compareSub = document.getElementById('compare-sub');
+  var unitNote = document.getElementById('unit-note');
+
+  function toNumber(el) {
+    var raw = String(el.value == null ? '' : el.value).replace(/,/g, '').trim();
+    if (raw === '' || raw === '.') { return null; }
+    var n = parseFloat(raw);
+    if (!isFinite(n) || n <= 0) { return null; }
+    return n;
+  }
+
+  function format(n) {
+    if (!isFinite(n)) { return '—'; }
+    return n.toLocaleString('ko-KR', { maximumFractionDigits: 2 });
+  }
+
+  function money(n) {
+    return format(n) + '원';
+  }
+
+  function update() {
+    var unitA = aUnit.value;
+    dailyUnitLabel.textContent = unitA;
+
+    var priceA = toNumber(aPrice);
+    var qtyA = toNumber(aQty);
+    var perA = (priceA !== null && qtyA !== null) ? priceA / qtyA : null;
+    var daily = toNumber(dailyInput);
+
+    if (perA === null) {
+      outAUnit.textContent = '—';
+    } else {
+      outAUnit.textContent = format(perA) + '원/' + unitA;
+    }
+
+    var monthA = null;
+    var yearA = null;
+    if (perA !== null && daily !== null) {
+      monthA = perA * daily * 30;
+      yearA = perA * daily * 365;
+      outADaily.textContent = format(daily);
+      outAUnitName.textContent = unitA;
+      outAMonth.textContent = money(monthA);
+      outAYear.textContent = money(yearA);
+      outACosts.hidden = false;
+    } else {
+      outACosts.hidden = true;
+    }
+
+    var priceB = toNumber(bPrice);
+    var qtyB = toNumber(bQty);
+    var perB = (priceB !== null && qtyB !== null) ? priceB / qtyB : null;
+    var unitB = bUnit.value;
+
+    var monthB = null;
+    var yearB = null;
+    if (perB === null) {
+      blockB.hidden = true;
+    } else {
+      blockB.hidden = false;
+      outBUnit.textContent = format(perB) + '원/' + unitB;
+      if (daily !== null) {
+        monthB = perB * daily * 30;
+        yearB = perB * daily * 365;
+        outBDaily.textContent = format(daily);
+        outBUnitName.textContent = unitB;
+        outBMonth.textContent = money(monthB);
+        outBYear.textContent = money(yearB);
+        outBCosts.hidden = false;
+      } else {
+        outBCosts.hidden = true;
+      }
+    }
+
+    var showNote = false;
+    if (yearA !== null && yearB !== null) {
+      var diff = yearA - yearB;
+      var sameUnit = (unitA === unitB);
+      var unitTxt = sameUnit ? unitA : unitA + '/일';
+
+      if (Math.abs(diff) < 0.005) {
+        compareText.textContent = '두 제품의 연간 비용이 같습니다. 연 ' + money(yearA) + '입니다.';
+        compareSub.textContent = 'A ' + format(perA) + '원/' + unitA + ' · B ' + format(perB) + '원/' + unitB + ' · 하루 ' + format(daily) + unitTxt + ' 기준';
+      } else if (diff > 0) {
+        compareText.textContent = 'B가 연 ' + money(diff) + ' 더 쌉니다.';
+        compareSub.textContent = 'A 연 ' + money(yearA) + ' · B 연 ' + money(yearB) + ' · 하루 ' + format(daily) + unitTxt + ' 기준';
+      } else {
+        compareText.textContent = 'A가 연 ' + money(-diff) + ' 더 쌉니다.';
+        compareSub.textContent = 'A 연 ' + money(yearA) + ' · B 연 ' + money(yearB) + ' · 하루 ' + format(daily) + unitTxt + ' 기준';
+      }
+      compare.hidden = false;
+
+      if (!sameUnit) {
+        unitNote.textContent = 'A는 ' + unitA + ', B는 ' + unitB + ' 단위로 넣었습니다. 단위가 다르면 이 차액은 의미가 없으니 같은 단위끼리 다시 넣어 보세요.';
+        showNote = true;
+      }
+    } else if (perA !== null && perB !== null) {
+      var unitDiff = perA - perB;
+      if (Math.abs(unitDiff) < 0.005) {
+        compareText.textContent = '단위당 가격이 같습니다(' + format(perA) + '원/' + unitA + ').';
+      } else if (unitDiff > 0) {
+        compareText.textContent = 'B가 ' + format(unitDiff) + '원/' + unitA + ' 더 쌉니다.';
+      } else {
+        compareText.textContent = 'A가 ' + format(-unitDiff) + '원/' + unitA + ' 더 쌉니다.';
+      }
+      compareSub.textContent = '하루 사용량을 넣으면 어느 쪽이 연에 얼마 더 싼지까지 나옵니다.';
+      compare.hidden = false;
+
+      if (unitA !== unitB) {
+        unitNote.textContent = 'A는 ' + unitA + ', B는 ' + unitB + ' 단위로 넣었습니다. 단위가 다르면 이 비교는 의미가 없으니 같은 단위끼리 다시 넣어 보세요.';
+        showNote = true;
+      }
+    } else {
+      compare.hidden = true;
+    }
+    unitNote.hidden = !showNote;
+  }
+
+  function digitsOnly(v) {
+    return String(v).replace(/[^0-9]/g, '').slice(0, 12);
+  }
+
+  function decimalOnly(v) {
+    var s = String(v).replace(/[^0-9.]/g, '');
+    var i = s.indexOf('.');
+    if (i >= 0) {
+      s = s.slice(0, i + 1) + s.slice(i + 1).replace(/\./g, '');
+    }
+    return s.slice(0, 14);
+  }
+
+  function withCommas(digits) {
+    return digits.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+
+  function attachPrice(el) {
+    el.addEventListener('input', function () {
+      var v = digitsOnly(el.value);
+      if (v !== el.value) { el.value = v; }
+      update();
+    });
+    el.addEventListener('focus', function () {
+      var v = digitsOnly(el.value);
+      if (v !== el.value) { el.value = v; }
+    });
+    el.addEventListener('blur', function () {
+      var v = digitsOnly(el.value);
+      el.value = v ? withCommas(v) : '';
+      update();
+    });
+  }
+
+  function attachDecimal(el) {
+    el.addEventListener('input', function () {
+      var v = decimalOnly(el.value);
+      if (v !== el.value) { el.value = v; }
+      update();
+    });
+    el.addEventListener('blur', function () {
+      var v = decimalOnly(el.value);
+      if (v === '' || v === '.') { el.value = ''; }
+      update();
+    });
+  }
+
+  attachPrice(aPrice);
+  attachPrice(bPrice);
+  attachDecimal(aQty);
+  attachDecimal(bQty);
+  attachDecimal(dailyInput);
+
+  aUnit.addEventListener('change', update);
+  bUnit.addEventListener('change', update);
+
+  update();
+})();
+</script>
+</body>
+</html>
