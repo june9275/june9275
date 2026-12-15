@@ -210,17 +210,6 @@ body.home .section-head h2 {
   align-items: center;
   padding: 58px 0 66px;
 }
-.hero::before {
-  content: "";
-  position: absolute;
-  top: -40px;
-  left: -80px;
-  right: 26%;
-  height: 380px;
-  background: radial-gradient(58% 100% at 26% 30%, #F7EDE2 0%, rgba(251, 248, 242, 0) 72%);
-  pointer-events: none;
-  z-index: -1;
-}
 body.home .hero h1 {
   margin: 15px 0 16px;
   font-size: clamp(32px, 4vw, 48px);
@@ -596,7 +585,6 @@ body.home .copyright {
     gap: 36px;
     padding: 44px 0 52px;
   }
-  .hero::before { left: -40px; }
   .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
   .latest-list { grid-template-columns: minmax(0, 1fr); gap: 16px; }
@@ -633,7 +621,6 @@ body.home .copyright {
     gap: 26px;
     padding: 30px 0 12px;
   }
-  .hero::before { height: 260px; left: -20px; right: 10%; }
   body.home .hero h1 { margin: 12px 0 12px; font-size: 30px; max-width: none; }
   .hero .lead { font-size: 15.5px; max-width: none; margin-bottom: 20px; }
   .hero-media { order: 2; }
