@@ -62,7 +62,7 @@ body.home .home-header {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  background: rgba(251, 248, 242, 0.84);
+  background: rgba(251, 248, 242, 0.9);
   -webkit-backdrop-filter: blur(14px) saturate(150%);
   backdrop-filter: blur(14px) saturate(150%);
   border-bottom: 1px solid var(--line);
