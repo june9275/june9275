@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4280625501353858" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USB 허브 유전원 vs 무전원 차이 — 포트별 전력 계산(USB 2.0·3.0·PD)과 연결 기기별 선택 기준 | 준의 생활 장비 노트</title>
+<meta name="description" content="USB 허브는 호스트 포트 하나가 주는 전력(USB 2.0 5V·500mA=2.5W, USB 3.0 5V·900mA=4.5W)을 허브 회로와 포트들이 나눠 씁니다. BC 1.2·Type-C 5V/3A·PD 60W·100W·240W 규격별 공급 전력 표, 외장 HDD·SSD·웹캠·스마트폰 충전의 소비 전력 합산 예시, 어댑터 출력·PD 패스스루·데이터 속도 표기 읽는 법, 2026-12-25 G마켓 확인 8종(13,900~511,860원, 10만 원 이상 2종)을 정리했습니다.">
+<link rel="canonical" href="https://junegear.com/posts/2026-12-25-usb-hub-powered-vs-unpowered.html">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="준의 생활 장비 노트">
+<meta property="og:title" content="USB 허브 유전원 vs 무전원 차이 — 포트별 전력 계산(USB 2.0·3.0·PD)과 연결 기기별 선택 기준">
+<meta property="og:description" content="USB 허브는 호스트 포트 하나가 주는 전력(USB 2.0 5V·500mA=2.5W, USB 3.0 5V·900mA=4.5W)을 허브 회로와 포트들이 나눠 씁니다. BC 1.2·Type-C 5V/3A·PD 60W·100W·240W 규격별 공급 전력 표, 외장 HDD·SSD·웹캠·스마트폰 충전의 소비 전력 합산 예시, 어댑터 출력·PD 패스스루·데이터 속도 표기 읽는 법, 2026-12-25 G마켓 확인 8종(13,900~511,860원, 10만 원 이상 2종)을 정리했습니다.">
+<meta property="og:url" content="https://junegear.com/posts/2026-12-25-usb-hub-powered-vs-unpowered.html">
+<meta property="og:image" content="https://junegear.com/assets/img/og/og-tech.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@sourcing_bridge">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "USB 허브 유전원 vs 무전원 차이 — 포트별 전력 계산(USB 2.0·3.0·PD)과 연결 기기별 선택 기준", "description": "USB 허브는 호스트 포트 하나가 주는 전력(USB 2.0 5V·500mA=2.5W, USB 3.0 5V·900mA=4.5W)을 허브 회로와 포트들이 나눠 씁니다. BC 1.2·Type-C 5V/3A·PD 60W·100W·240W 규격별 공급 전력 표, 외장 HDD·SSD·웹캠·스마트폰 충전의 소비 전력 합산 예시, 어댑터 출력·PD 패스스루·데이터 속도 표기 읽는 법, 2026-12-25 G마켓 확인 8종(13,900~511,860원, 10만 원 이상 2종)을 정리했습니다.", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ko", "author": {"@type": "Person", "name": "박영준"}, "publisher": {"@type": "Organization", "name": "준의 생활 장비 노트"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://junegear.com/posts/2026-12-25-usb-hub-powered-vs-unpowered.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "무전원 USB 허브에 외장하드를 꽂아도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "2.5인치 외장 HDD는 회전을 시작할 때 최대 1.2A(5V 기준 6W)까지 쓰고 평소에도 0.5~1A를 씁니다. USB 3.0 포트 하나가 내주는 900mA(4.5W)에서 허브 회로가 먼저 쓰고 남는 전력으로는 빠듯해 인식이 끊기거나 다시 시작될 수 있습니다. 외장 HDD를 상시로 붙인다면 어댑터가 있는 유전원 허브를 씁니다."}}, {"@type": "Question", "name": "USB-C 허브의 100W 표기는 무엇을 뜻하나요?", "acceptedAnswer": {"@type": "Answer", "text": "보통 PD 패스스루(충전 전원이 허브를 거쳐 노트북으로 들어가는 것) 입력 상한을 뜻합니다. 허브 자체가 10~15W를 쓰므로 '입력 100W, 노트북 출력 85W'처럼 입력과 출력이 나뉘어 표기되는 제품이 많습니다. '100W'만 적혀 있으면 입력인지 출력인지 판매처에 확인합니다."}}, {"@type": "Question", "name": "USB 3.2 Gen1과 Gen2는 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "데이터 속도가 Gen1 5Gbps, Gen2 10Gbps, Gen2x2 20Gbps로 다릅니다. 포트 전력 상한은 900mA(4.5W)로 같지만 외장 SSD를 쓰면 체감 속도가 갈립니다. 허브와 케이블, 연결한 기기가 같은 규격이어야 그 속도가 나옵니다."}}, {"@type": "Question", "name": "유전원 허브에 더 큰 출력의 어댑터를 써도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "전압이 허브 표기와 같고 출력 전류(또는 W)가 같거나 큰 어댑터는 쓸 수 있습니다. 전압이 다르면 쓰지 않습니다. 어댑터 출력에서 허브 자체 소비를 뺀 나머지를 포트들이 나눠 쓰므로, 출력 ÷ 포트 수가 연결 기기의 소비 전류보다 큰지 확인합니다."}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="준의 생활 장비 노트" href="https://junegear.com/feed.xml">
+<meta name="naver-site-verification" content="1d2b0e669c86fdebeb286eeb581c755a3676d46c">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D7ZN1CS648"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-D7ZN1CS648');
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">준의 생활 장비 노트</a>
+  <p class="tag">가전·살림·운동 장비, 살 때 확인할 것들</p>
+</header>
+<main>
+<article>
+  <h1>USB 허브 유전원 vs 무전원 차이 — 포트별 전력 계산(USB 2.0·3.0·PD)과 연결 기기별 선택 기준</h1>
+  <p class="note">2026-12-25</p>
+  <p class="topic-link"><a href="../topics/tech.html">주제: IT·사무·차량 장비 글 더 보기</a></p>
+  <p class="disclosure">이 포스팅은 애드픽 활동의 일환으로, 이 글의 링크를 통해 구매하실 경우 일정액의 수수료를 받습니다. 이 글의 상품 링크는 애드픽(G마켓) 제휴 링크입니다.</p>
+  <div class="summary">
+    <strong>이 세 가지만 보면 됩니다</strong>
+    <ol>
+      <li><strong>기준은 호스트 포트 하나가 주는 전력입니다.</strong> USB 2.0은 <strong>5V·500mA=2.5W</strong>, USB 3.0/3.2 Gen1은 <strong>5V·900mA=4.5W</strong>입니다. 무전원(버스파워) 허브는 이 한 포트의 전력을 허브 회로와 모든 하위 포트가 나눠 씁니다.</li>
+      <li><strong>무전원으로 버티는 기기와 아닌 기기가 갈립니다.</strong> 키보드·마우스·메모리(수십~250mA)는 괜찮지만, 2.5인치 외장 HDD(0.5~1A, 스핀업 최대 1.2A), 웹캠 여러 개, 스마트폰 충전(7.5~15W)은 한 포트 예산을 통째로 쓰므로 <strong>어댑터가 있는 유전원 허브</strong>가 맞습니다.</li>
+      <li><strong>표기는 '어댑터 출력 ÷ 포트 수'와 'PD 입력/출력'을 나눠서 봅니다.</strong> 어댑터 5V·2.5A(12.5W)를 4포트에 나누면 포트당 625mA입니다. 데이터 속도는 USB 3.2 Gen1 5Gbps·Gen2 10Gbps·Gen2x2 20Gbps·USB4 40Gbps를 구분합니다. 2026-12-25 G마켓 확인 8종은 13,900~511,860원입니다.</li>
+    </ol>
+  </div>
+
+  <p>USB 허브를 고를 때 '포트 4개', 'USB 3.0'만 보고 사면 외장하드가 인식됐다 끊기거나, 노트북 충전이 느려지는 일이 생깁니다. 이유는 대부분 <strong>전력</strong>입니다. USB는 포트마다 내줄 수 있는 전류가 정해져 있고, 어댑터 없는 허브는 그 한 포트의 몫을 나눠 쓰기 때문입니다. 이 글은 ① 규격별 공급 전력 ② 무전원 허브의 한계 ③ 연결 기기별 소비 전력과 합산 예시 ④ 유전원 허브 표기 읽는 법 ⑤ 구매 전 체크리스트 ⑥ 2026-12-25 확인한 8종 ⑦ 사기 전 여섯 줄 ⑧ 자주 묻는 질문 순서로 정리합니다. 수치는 USB-IF 사양·TI 백서·제조사 공개 사양을 기준으로 했고, 가격은 2026-12-25 G마켓 검색 결과의 표시 판매가입니다.</p>
+
+  <h2>1. 규격별 공급 전력 비교표 — USB 2.0·3.0·Type-C·PD</h2>
+  <p>USB의 전력은 전압(V) × 전류(A) = 와트(W)입니다. 기기가 포트에서 얼마를 받을 수 있는지는 연결된 <strong>규격과 포트 종류</strong>가 정합니다. 아래 표의 USB 2.0·3.0 값은 호스트(PC·노트북) 포트 하나가 기기에 내줄 수 있는 상한입니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>규격·모드</th><th>전압</th><th>최대 전류</th><th>최대 전력</th><th>비고</th></tr></thead>
+    <tbody>
+      <tr><td><strong>USB 2.0</strong>(구성 후)</td><td>5V</td><td>500mA</td><td><strong>2.5W</strong></td><td>단위부하 100mA(5개)</td></tr>
+      <tr><td><strong>USB 3.0·3.2 Gen1</strong></td><td>5V</td><td>900mA</td><td><strong>4.5W</strong></td><td>단위부하 150mA(6개)</td></tr>
+      <tr><td><strong>USB BC 1.2</strong>(DCP·CDP)</td><td>5V</td><td>1.5A</td><td><strong>7.5W</strong></td><td>충전 전용 포트·충전 겸용 포트</td></tr>
+      <tr><td><strong>USB Type-C 5V/1.5A</strong></td><td>5V</td><td>1.5A</td><td>7.5W</td><td>CC 저항(Rp 22kΩ)으로 광고, PD 없이 가능</td></tr>
+      <tr><td><strong>USB Type-C 5V/3A</strong></td><td>5V</td><td>3.0A</td><td><strong>15W</strong></td><td>CC 저항(Rp 10kΩ)으로 광고, PD 없이 가능</td></tr>
+      <tr><td><strong>USB PD 60W</strong></td><td>20V</td><td>3.0A</td><td>60W</td><td>5A 케이블 불필요</td></tr>
+      <tr><td><strong>USB PD 100W</strong></td><td>20V</td><td>5.0A</td><td>100W</td><td>5A·e-mark 케이블 필요</td></tr>
+      <tr><td><strong>USB PD 3.1 EPR</strong></td><td>28V·36V·48V</td><td>5.0A</td><td>140W·180W·<strong>240W</strong></td><td>EPR 케이블, PD 3.1부터</td></tr>
+      <tr><td><strong>무전원 허브 예산(USB-IF 백서 예시)</strong></td><td>4.75V</td><td>3.0A(14.25W) − 케이블 손실 2.25W</td><td><strong>약 12W</strong></td><td>허브 회로 자체 소비 1.75~4.75W, 하위 포트당 규격 보장은 100mA(2.0)/150mA(3.2)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-25 G마켓 기준이며 변동될 수 있습니다. 전력 수치는 USB-IF 사양과 Texas Instruments 백서(USB 전원 수준 표: 2.0 5V·500mA·2.5W / 3.0·3.1 5V·900mA·4.5W / BC 1.2 5V·1.5A·7.5W / Type-C 5V·3A·15W / PD 3.0 20V·5A·100W / PD 3.1 48V·5A·240W)를 정리한 것입니다. 무전원 허브 예산 12W와 허브 회로 소비 1.75~4.75W는 USB-IF의 UFP Powered Hub 백서(2021) 예시에서 나온 값으로, 특정 허브의 보증 수치가 아닙니다.</p>
+
+  <div class="partner">
+    <strong>대표 상품 — IPTIME UH505 5포트 유전원 허브 개별전원 4포트 USB3.0+1포트 전용충전 스타배송 — 22,900원</strong>
+    <p class="note">2026-12-25 G마켓 'USB 허브' 검색에서 확인된 상품입니다. 상품명에 'IPTIME', 'UH505', '5포트 유전원 허브', '개별전원', '4포트 USB3.0+1포트 전용충전'이 표기돼 있습니다. 어댑터 출력(W·A)과 포트당 공급 전류는 상품명에서 확인되지 않아 표기 미확인입니다. 판매자 남강샵, 배송비 3,000원. G마켓 검색 표시 상품평 32건·구매 4,770건. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/HN65ST" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <h2>2. 무전원(버스파워) 허브의 한계 — 한 포트를 나눠 쓰는 구조</h2>
+  <p>무전원 허브는 어댑터 없이 컴퓨터 포트 하나에서 전원을 받습니다. USB 3.0 포트 하나가 900mA(4.5W)를 내주면, 그중 허브 컨트롤러가 단위부하 1개(150mA)를 먹고 나머지 약 750mA를 하위 포트들이 나눠 씁니다. 그런데 규격이 <strong>하위 포트 하나에 보장하는 전류는 150mA</strong>뿐입니다. 포트가 4개 달려 있어도 네 포트가 동시에 900mA씩 받는 구조가 아닙니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>구분</th><th>무전원(버스파워) 허브</th><th>유전원(셀프파워) 허브</th></tr></thead>
+    <tbody>
+      <tr><td><strong>전원 출처</strong></td><td>컴퓨터의 호스트 포트 하나</td><td>별도 AC 어댑터</td></tr>
+      <tr><td><strong>전체 예산</strong></td><td>USB 3.0 호스트 포트 기준 900mA(4.5W). USB-IF 백서 예시는 12W</td><td>어댑터 표기 출력(예: 5V·2.5A=12.5W, 12V·3A=36W)</td></tr>
+      <tr><td><strong>허브 자체 소비</strong></td><td>컨트롤러 등 1.75~4.75W(USB-IF 백서 예시)</td><td>같은 회로 소비를 어댑터에서 뺌</td></tr>
+      <tr><td><strong>하위 포트당</strong></td><td>규격 보장 100mA(USB 2.0)·150mA(USB 3.2) 저전력 포트</td><td>어댑터 출력 ÷ 포트 수. 규격상 최대 500mA(2.0)·900mA(3.2)까지 가능</td></tr>
+      <tr><td><strong>약한 전력 알림</strong></td><td>전력이 모자라면 USB Billboard 장치로 알림. 받는 전력이 4.5W 미만이면 장치로 잡히지 않아야 함(백서)</td><td>해당 없음</td></tr>
+      <tr><td><strong>주 쓰임</strong></td><td>키보드·마우스·메모리·카드리더기 등 저전력 주변기기</td><td>외장 HDD·SSD 상시, 웹캠 여러 개, 스마트폰 충전, 도킹스테이션</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-25 G마켓 기준이며 변동될 수 있습니다. 무전원 허브의 하위 포트 보장 전류와 'USB 3.2 버스파워 허브는 전력 한계로 인증 사례가 없다'는 점은 USB-IF UFP Powered Hub 백서(Rev 0.8, 2021)와 이를 정리한 공개 자료를 기준으로 했습니다. 유전원이라도 어댑터가 작으면 포트당 전류가 규격 상한에 못 미칩니다. 예를 들어 5V·2.5A(12.5W) 어댑터를 단 4포트 허브는 네 포트가 동시에 쓸 때 포트당 625mA입니다.</p>
+
+  <h2>3. 연결 기기별 필요 전력과 합산 예시</h2>
+  <p>기기의 소비 전류는 사양표의 '5V 0.9A' 같은 입력 표기나 바닥 라벨에서 확인합니다. 아래 표는 벤더 문서·공개 자료에서 확인되는 흔한 범위로, 같은 기종이라도 모델마다 다릅니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>기기</th><th>흔한 소비 전류</th><th>5V 기준 전력</th><th>무전원 4포트 허브에서</th><th>비고</th></tr></thead>
+    <tbody>
+      <tr><td><strong>키보드</strong></td><td>50~100mA</td><td>0.25~0.5W</td><td>가능</td><td>백라이트 모델이 상한</td></tr>
+      <tr><td><strong>마우스·무선 수신기</strong></td><td>30~100mA</td><td>0.15~0.5W</td><td>가능</td><td>충전 중인 무선 마우스는 더 먹음</td></tr>
+      <tr><td><strong>USB 메모리</strong></td><td>100~250mA</td><td>0.5~1.25W</td><td>가능</td><td>복사·포맷 중 순간 상승</td></tr>
+      <tr><td><strong>SD 카드 리더기</strong></td><td>수십~200mA</td><td>0.25~1W</td><td>가능</td><td>제품마다 다름</td></tr>
+      <tr><td><strong>1080p 웹캠</strong></td><td>100~500mA</td><td>0.5~2.5W</td><td>1개는 대개 가능, 2개는 위험</td><td>4K·오토포커스 웹캠은 수백 mA~</td></tr>
+      <tr><td><strong>휴대용 SSD</strong></td><td>0.5A(삼성 T7 '2.5W' 안내)</td><td>2.5W</td><td>단독이면 가능</td><td>스핀업이 없어 HDD보다 순간 부하가 작음</td></tr>
+      <tr><td><strong>2.5인치 외장 HDD</strong></td><td>평소 0.5~1A, 회전 시작(스핀업) 최대 1.2A</td><td>2.5~6W(읽기·쓰기 평균 2.4W, 유휴 1.45W)</td><td>단독도 빠듯, 스핀업 시 초과</td><td>Seagate BarraCuda 4·5TB 제품 매뉴얼: 스핀업 최대 1.2A·5V</td></tr>
+      <tr><td><strong>스마트폰 충전</strong></td><td>1.5A(BC 1.2)~3A(Type-C 5V)</td><td>7.5~15W</td><td>불가(무전원 포트 보장 0.15A)</td><td>BC 1.2·Type-C 3A·PD 충전 포트가 따로 있는 허브를 씀</td></tr>
+      <tr><td><strong>유선 헤드셋·마이크</strong></td><td>약 100mA</td><td>0.5W</td><td>가능</td><td>사운드카드 내장형은 더 먹을 수 있음</td></tr>
+      <tr><td><strong>유선랜 동글·캡처카드</strong></td><td>수백 mA~</td><td>1~2.5W</td><td>1개는 대개 가능</td><td>제품 사양표의 소비 전류 확인</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-25 G마켓 기준이며 변동될 수 있습니다. 기기 소비 전류는 Seagate 제품 매뉴얼, 삼성 포터블 SSD 안내, USB-IF 백서와 공개 정리 자료에서 확인되는 범위이고, 개별 제품의 정확한 값은 그 제품의 사양표가 우선입니다. 아래 합산 예시는 위 범위의 가운데 값을 넣어 계산한 것입니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>조합 예시(가정)</th><th>합산 전류</th><th>합산 전력</th><th>무전원 4포트(USB 3.0) 판정</th><th>권장</th></tr></thead>
+    <tbody>
+      <tr><td>A. 키보드 0.1A + 마우스 0.05A + 웹캠 0.3A + 메모리 0.2A</td><td>0.65A</td><td>3.25W</td><td>여유 있음(900mA−허브 150mA=750mA 이내)</td><td>무전원 가능</td></tr>
+      <tr><td>B. 휴대용 SSD 0.5A + 웹캠 0.3A</td><td>0.8A</td><td>4.0W</td><td>750mA 초과 → 순간 끊김 가능</td><td>유전원 또는 SSD를 컴퓨터에 직결</td></tr>
+      <tr><td>C. 2.5인치 HDD 0.5A + 키보드 0.1A</td><td>평소 0.6A / 스핀업 1.3A</td><td>3.0W / 6.5W</td><td>스핀업 때 900mA 초과 → 리셋 가능</td><td>유전원</td></tr>
+      <tr><td>D. 스마트폰 충전 3A(15W)</td><td>3.0A</td><td>15W</td><td>불가</td><td>유전원·충전 전용 포트(BC 1.2·PD)</td></tr>
+      <tr><td>E. 키보드 0.1A + 마우스 0.05A + SD 리더 0.1A + 메모리 0.1A</td><td>0.35A</td><td>1.75W</td><td>여유 있음</td><td>무전원 가능</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-25 G마켓 기준이며 변동될 수 있습니다. 합산은 포트당 전류를 단순 합산한 가정 계산으로, 케이블 손실·허브의 포트별 전류 제한·기기 순간 전류에 따라 결과가 달라집니다. B에서 T7(0.5A) 하나만 꽂으면 750mA 안에 들어가 동작하는 경우가 많지만, 스핀업이 있는 HDD가 함께 있으면 1.7A를 순간적으로 요구해 먼저 연결된 기기가 리셋될 수 있습니다.</p>
+
+  <h2>4. 유전원 허브 표기 읽는 법 — 어댑터·PD·데이터 속도</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>표기</th><th>뜻</th><th>확인 포인트</th></tr></thead>
+    <tbody>
+      <tr><td><strong>어댑터 5V·2.5A(12.5W)</strong></td><td>유전원 허브에 함께 오는 어댑터의 출력</td><td>출력 ÷ 포트 수 = 포트당 몫. 4포트면 625mA/포트</td></tr>
+      <tr><td><strong>개별전원·개별 스위치</strong></td><td>포트마다 전원을 켜고 끄는 스위치 또는 개별 전원 표기</td><td>사용하지 않는 포트를 꺼 전력을 아끼고, 기기 오작동을 막음</td></tr>
+      <tr><td><strong>PD 100W (입력·출력 분리 표기)</strong></td><td>PD 패스스루. 충전기가 허브를 거쳐 노트북으로 전원을 보냄</td><td>'입력 100W → 노트북 출력 85W'처럼 입력·출력이 나뉜 표기가 있음. 차이 15W가 허브 자체 소비·손실(제품마다 10~15W 안팎)</td></tr>
+      <tr><td><strong>USB 3.2 Gen1</strong></td><td>데이터 5Gbps</td><td>허브·케이블·기기가 같은 규격이어야 이 속도</td></tr>
+      <tr><td><strong>USB 3.2 Gen2</strong></td><td>데이터 10Gbps</td><td>외장 SSD 쓸 때 체감 차이가 큼</td></tr>
+      <tr><td><strong>USB 3.2 Gen2x2</strong></td><td>데이터 20Gbps</td><td>Gen2x2를 지원하는 기기·케이블이 필요</td></tr>
+      <tr><td><strong>USB4·썬더볼트</strong></td><td>USB4 40Gbps(썬더볼트5 80Gbps, 대역폭 부스트 120Gbps)</td><td>도킹스테이션·고가 모델. 호스트가 같은 규격을 지원해야 성능이 나옴</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-25 G마켓 기준이며 변동될 수 있습니다. PD 패스스루의 입력·출력 차이는 제품명·상세 표기에 따라 다르므로, 'PD 100W'만 적혀 있으면 입력 상한인지 노트북 출력인지 판매처에 확인합니다. 데이터 속도 규격은 USB-IF 사양(USB 2.0 480Mbps, USB 3.0/3.2 Gen1 5Gbps, Gen2 10Gbps, Gen2x2 20Gbps)을 정리한 것입니다. 외장 SSD 속도는 <a href="2026-12-22-external-ssd-speed-guide.html">외장 SSD 속도 비교</a> 글에서 따로 다뤘습니다.</p>
+
+  <h2>5. 구매 전 확인 체크리스트</h2>
+  <ul>
+    <li><strong>어댑터가 포함되는지</strong> — 상품명·구성품에 '어댑터 포함', '유전원'이 있는지. 없으면 버스파워로 본다.</li>
+    <li><strong>어댑터 출력과 포트 수</strong> — 출력(W·A) ÷ 사용 포트 수가 연결할 기기의 소비 전류보다 큰지 계산한다.</li>
+    <li><strong>충전 포트 종류</strong> — 스마트폰을 충전하려면 BC 1.2(1.5A) 또는 Type-C 3A·PD 충전 포트가 따로 있는지 본다.</li>
+    <li><strong>데이터 속도</strong> — 5Gbps(Gen1)로 충분한지, 외장 SSD를 쓴다면 10Gbps(Gen2) 이상이 필요한지 정한다.</li>
+    <li><strong>PD 입력·출력 분리 표기</strong> — 노트북을 충전한다면 입력 W와 노트북 출력 W를 따로 확인한다.</li>
+    <li><strong>포트 모양과 케이블</strong> — USB-A인지 USB-C인지, 케이블 길이(1m·1.2m·1.4m·1.5m 표기)가 책상 배치에 맞는지 본다.</li>
+  </ul>
+  <p class="note">가격은 2026-12-25 G마켓 기준이며 변동될 수 있습니다. 이 체크리스트는 USB-IF 사양과 공개 안내를 정리한 일반 기준입니다. 노트북 충전기 와트 계산은 <a href="2026-12-21-laptop-charger-wattage.html">노트북 충전기 와트(W) 확인과 선택</a>, USB-C 충전기 합산은 <a href="2026-12-17-usb-c-charger-wattage.html">USB-C 충전기 몇 W 사야 하나</a> 글을 함께 봅니다.</p>
+
+  <h2>6. 2026-12-25 확인한 USB 허브·도킹스테이션 8종</h2>
+  <p class="note">가격은 2026-12-25 G마켓 기준이며 변동될 수 있습니다. 아래 8종 모두 G마켓 제휴 링크(애드픽)이고, 가격은 G마켓 검색 결과의 표시 판매가입니다. 상품명에 '유전원'이 표기된 허브 4종(1·2·3·7번), 4포트 허브 2종(4·5번), C타입 멀티허브 1종(6번), 썬더볼트5 도킹스테이션 1종(8번)을 넣었고, 10만 원 이상은 7·8번 2종입니다(최고가 8번 511,860원, 최저가 3번 13,900원). 어댑터 출력·포트당 전류·PD 입력/출력·데이터 속도는 상품명에서 확인되지 않아 표기 미확인입니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>번호·제품</th><th>상품명에 적힌 표기</th><th>판매가(원가·할인)</th><th>상품평·구매</th><th>판매자·배송</th></tr></thead>
+    <tbody>
+      <tr><td>1 IPTIME UH505 5포트 유전원 허브 개별전원 4포트 USB3.0+1포트 전용충전</td><td>유전원·5포트(4 USB3.0+1 충전)</td><td>22,900원</td><td>32·4,770</td><td>남강샵 · 3,000원</td></tr>
+      <tr><td>2 IPTIME UH508 8포트 유전원 허브 개별전원 7포트 USB3.0+1포트 전용충전</td><td>유전원·8포트(7 USB3.0+1 충전)</td><td>27,900원</td><td>19·1,074</td><td>남강샵 · 3,000원</td></tr>
+      <tr><td>3 MT-HU30 4포트 USB3.0 유전원 고속 USB허브 개별스위치</td><td>유전원·4포트·개별스위치</td><td>13,900원</td><td>135·1,267</td><td>컴길 · 무료</td></tr>
+      <tr><td>4 베이직기어 멀티포트 USB 3.0 허브 1.4m 케이블 4포트 알루미늄 본체</td><td>USB 3.0·4포트·1.4m</td><td>14,160원 (14,900원·4%)</td><td>123·2만+</td><td>GN스토어 · 3,000원</td></tr>
+      <tr><td>5 케이베스트 USB C타입 허브 8in1 멀티허브 4K HDMI 노트북 맥북</td><td>C타입·8in1·4K HDMI</td><td>20,430원 (22,500원·9%)</td><td>113·4,458</td><td>smartkorea. · 2,500원</td></tr>
+      <tr><td>6 삼성전자 6in1 C타입 USB 멀티 허브 SL-MH1061C 골드 HDMI 8K 30Hz 100W</td><td>6in1·C타입·HDMI 8K 30Hz·100W</td><td>59,000원</td><td>49·1,324</td><td>Samsung스토어 · 무료</td></tr>
+      <tr><td>7 오리코 USB허브 10포트(AT2U3-10AB/유전원/어댑터포함)</td><td>10포트·유전원·어댑터포함</td><td>110,710원 (117,700원·5%)</td><td>표시 없음</td><td>오리코국내총판 · 무료</td></tr>
+      <tr><td>8 아트뮤 인텔 인증 썬더볼트5 독 USB4 도킹스테이션 T5D110</td><td>인텔 인증·썬더볼트5 독·USB4 도킹스테이션</td><td>511,860원 (538,800원·5%)</td><td>표시 없음</td><td>아트뮤 · 무료</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-25 G마켓 기준이며 변동될 수 있습니다. '상품명에 적힌 표기'는 G마켓 검색 결과 상품명에 적힌 문구만 옮긴 것이며, 어댑터 출력·포트당 전류·PD 입력/출력·데이터 속도·유전원 여부(4·5번)는 상품명에 없어 표기 미확인입니다. 상품평·구매 수는 G마켓 검색 결과에 표시된 값입니다.</p>
+
+  <div class="partner">
+    <strong>IPTIME UH508 8포트 유전원 허브 개별전원 7포트 USB3.0+1포트 전용충전 스타배송 — 27,900원</strong>
+    <p class="note">상품명에 'IPTIME', 'UH508', '8포트 유전원 허브', '개별전원', '7포트 USB3.0+1포트 전용충전'이 표기돼 있습니다. 어댑터 출력·포트당 공급 전류는 상품명에 없어 표기 미확인입니다. 판매자 남강샵, 배송비 3,000원. G마켓 검색 표시 상품평 19건·구매 1,074건. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/VK0DtD" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>MT-HU30 4포트 USB3.0 유전원 고속 USB허브 개별스위치 노트북 컴퓨터 PC 젠더 포트 확장 어댑터 HUB 추천 — 13,900원</strong>
+    <p class="note">상품명에 'MT-HU30', '4포트', 'USB3.0', '유전원', '고속 USB허브', '개별스위치'가 표기돼 있습니다. 어댑터 출력·포트당 공급 전류·어댑터 포함 여부는 상품명에 없어 표기 미확인입니다. 판매자 컴길, 무료배송. G마켓 검색 표시 상품평 135건·구매 1,267건. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/aoVJp8" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>베이직기어 멀티포트 USB 3.0 허브 1.4m 케이블 4포트 알루미늄 본체 스테디셀러 허브 — 14,160원 (원가 14,900원)</strong>
+    <p class="note">상품명에 '베이직기어', '멀티포트 USB 3.0 허브', '1.4m 케이블', '4포트', '알루미늄 본체'가 표기돼 있습니다. 유전원 여부·어댑터 포함 여부·포트당 전류는 상품명에 없어 표기 미확인입니다. 판매자 GN스토어, 배송비 3,000원. G마켓 검색 표시 상품평 123건·구매 2만+건. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/YPoGhu" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>케이베스트 USB C타입 허브 8in1 멀티허브 4K HDMI 노트북 맥북 — 20,430원 (원가 22,500원)</strong>
+    <p class="note">상품명에 '케이베스트', 'USB C타입 허브', '8in1 멀티허브', '4K HDMI', '노트북', '맥북'이 표기돼 있습니다. PD 입력/출력·데이터 속도·유전원 여부는 상품명에 없어 표기 미확인입니다. 판매자 smartkorea., 배송비 2,500원. G마켓 검색 표시 상품평 113건·구매 4,458건. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/uOQPH7" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>삼성전자 6in1 C타입 USB 멀티 허브 SL-MH1061C 골드 HDMI 8K 30Hz 100W 노트북 갤럭시북 갤럭시탭 호환 — 59,000원</strong>
+    <p class="note">상품명에 '삼성전자', '6in1', 'C타입 USB 멀티 허브', 'SL-MH1061C', '골드', 'HDMI 8K 30Hz', '100W'가 표기돼 있습니다. '100W'가 PD 입력 상한인지 노트북 출력인지, 데이터 속도·포트 구성은 상품명에 없어 표기 미확인입니다. 판매자 Samsung스토어, 무료배송. G마켓 검색 표시 상품평 49건·구매 1,324건. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/WVlzkA" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>오리코 USB허브 10포트(AT2U3-10AB/유전원/어댑터포함) --오리코 국내 총판-- — 110,710원 (원가 117,700원)</strong>
+    <p class="note">상품명에 '오리코', 'USB허브', '10포트', 'AT2U3-10AB', '유전원', '어댑터포함'이 표기돼 있습니다. 어댑터 출력·포트당 전류·데이터 속도는 상품명에 없어 표기 미확인입니다. 판매자 오리코국내총판, 무료배송. G마켓 검색 표시 상품평·구매 수 없음. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/1Xmsgd" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>아트뮤 인텔 인증 썬더볼트5 독 USB4 도킹스테이션 T5D110 — 511,860원 (원가 538,800원)</strong>
+    <p class="note">상품명에 '아트뮤', '인텔 인증', '썬더볼트5 독', 'USB4 도킹스테이션', 'T5D110'이 표기돼 있습니다. 포트 구성·PD 입력/출력·데이터 속도는 상품명에 없어 표기 미확인입니다. 판매자 아트뮤, 무료배송. G마켓 검색 표시 상품평·구매 수 없음. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/8JYogo" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <h2>7. 사기 전에 확인할 여섯 줄</h2>
+  <ul>
+    <li><strong>전원은 어댑터에서 오는가</strong> — '유전원', '어댑터 포함' 표기가 있는지. 없으면 컴퓨터 포트 하나의 900mA를 나눠 씁니다.</li>
+    <li><strong>어댑터 출력을 나눠 본다</strong> — 어댑터 W·A ÷ 포트 수가 연결 기기의 소비 전류보다 커야 합니다.</li>
+    <li><strong>외장 HDD·SSD는 스핀업 전류를 본다</strong> — 2.5인치 HDD는 회전 시작 때 최대 1.2A(6W)까지 올라가 유전원이 안전합니다.</li>
+    <li><strong>충전 포트를 따로 본다</strong> — 스마트폰 충전은 BC 1.2(1.5A)·Type-C 3A·PD 충전 포트가 필요합니다.</li>
+    <li><strong>데이터 속도를 확인</strong> — 5Gbps(Gen1)와 10Gbps(Gen2)를 구분하고, 외장 SSD는 허브·케이블·기기가 같은 규격이어야 합니다.</li>
+    <li><strong>PD 표기는 입력·출력을 나눠 읽는다</strong> — '100W'만 있으면 입력인지 노트북 출력인지 판매처에 묻습니다.</li>
+  </ul>
+  <p class="note">가격은 2026-12-25 G마켓 기준이며 변동될 수 있습니다. 이 글은 USB-IF 사양·백서와 상품명 표기를 정리한 것이며 자체 측정 후기가 아닙니다. 허브에 붙이는 보조배터리 용량 계산은 <a href="2026-12-15-power-bank-charge-count.html">보조배터리 충전 횟수</a> 글을 함께 봅니다.</p>
+
+  <h2>8. 자주 묻는 질문</h2>
+  <h3>무전원 USB 허브에 외장하드를 꽂아도 되나요?</h3>
+  <p>2.5인치 외장 HDD는 회전을 시작할 때 최대 1.2A(5V 기준 6W)까지 쓰고 평소에도 0.5~1A를 씁니다. USB 3.0 포트 하나가 내주는 900mA(4.5W)에서 허브 회로가 먼저 쓰고 남는 전력으로는 빠듯해 인식이 끊기거나 다시 시작될 수 있습니다. 외장 HDD를 상시로 붙인다면 어댑터가 있는 유전원 허브를 씁니다.</p>
+  <h3>USB-C 허브의 100W 표기는 무엇을 뜻하나요?</h3>
+  <p>보통 PD 패스스루(충전 전원이 허브를 거쳐 노트북으로 들어가는 것) 입력 상한을 뜻합니다. 허브 자체가 10~15W를 쓰므로 '입력 100W, 노트북 출력 85W'처럼 입력과 출력이 나뉘어 표기되는 제품이 많습니다. '100W'만 적혀 있으면 입력인지 출력인지 판매처에 확인합니다.</p>
+  <h3>USB 3.2 Gen1과 Gen2는 무엇이 다른가요?</h3>
+  <p>데이터 속도가 Gen1 5Gbps, Gen2 10Gbps, Gen2x2 20Gbps로 다릅니다. 포트 전력 상한은 900mA(4.5W)로 같지만 외장 SSD를 쓰면 체감 속도가 갈립니다. 허브와 케이블, 연결한 기기가 같은 규격이어야 그 속도가 나옵니다.</p>
+  <h3>유전원 허브에 더 큰 출력의 어댑터를 써도 되나요?</h3>
+  <p>전압이 허브 표기와 같고 출력 전류(또는 W)가 같거나 큰 어댑터는 쓸 수 있습니다. 전압이 다르면 쓰지 않습니다. 어댑터 출력에서 허브 자체 소비를 뺀 나머지를 포트들이 나눠 쓰므로, 출력 ÷ 포트 수가 연결 기기의 소비 전류보다 큰지 확인합니다.</p>
+
+  <nav class="related" aria-label="관련 글">
+  <h2>관련 글</h2>
+  <ul>
+    <li><a href="2026-12-17-usb-c-charger-wattage.html">USB-C 충전기 몇 W 사야 하나 — 폰 25W·노트북 65W, 하나로 충전할 때 합산</a></li>
+    <li><a href="2026-12-21-laptop-charger-wattage.html">노트북 충전기 와트(W) 확인과 선택 — 높은 W 써도 되는지, PD 65W·100W·140W·케이블 규격 계산</a></li>
+    <li><a href="2026-12-22-external-ssd-speed-guide.html">외장 SSD 속도 비교 — USB 3.2 Gen2(10Gbps)·Gen2x2(20Gbps)·썬더볼트 실측 전송 시간과 용량 선택</a></li>
+    <li><a href="2026-12-15-power-bank-charge-count.html">보조배터리 충전 횟수 — 5,000mAh 1회, 10,000mAh 2회, 30,000mAh 6회</a></li>
+    <li><a href="2026-12-23-hdmi-cable-version-guide.html">HDMI 케이블 버전 차이 — 1.4·2.0(18Gbps)·2.1(48Gbps) 대역폭·해상도와 길이별 선택 기준</a></li>
+  </ul>
+  </nav>
+</article>
+</main>
+<footer>
+  <p><a href="../about.html">사이트 소개</a> · <a href="../contact.html">문의</a> · <a href="../privacy.html">개인정보처리방침</a></p>
+  <p>이 사이트의 일부 링크는 애드픽 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
+</footer>
+</body>
+</html>
