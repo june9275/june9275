@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4280625501353858" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>웹캠 해상도·프레임·화각 선택 기준 — 720p·1080p·4K와 30·60fps, 화각(°FOV)·자동초점·마이크, USB 2.0·3.0 대역폭 계산, 2026-12-29 8종 | 준의 생활 장비 노트</title>
+<meta name="description" content="웹캠은 해상도와 프레임을 짝으로 보고 화각·자동초점·마이크·USB 규격을 확인합니다. 무압축(YUY2) 1080p 30fps는 초당 약 124MB(약 1Gbps)로 USB 2.0(480Mbps)을 넘어 MJPEG로 압축합니다. 대각 78° 화각은 50cm 거리에서 가로 약 71cm, 90°는 약 87cm를 담습니다. 2026-12-29 G마켓 확인 8종(15,000~278,000원, 10만 원 이상 2종)을 소개합니다.">
+<link rel="canonical" href="https://junegear.com/posts/2026-12-29-webcam-resolution-fps-guide.html">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="준의 생활 장비 노트">
+<meta property="og:title" content="웹캠 해상도·프레임·화각 선택 기준 — 720p·1080p·4K와 30·60fps, 화각(°FOV)·자동초점·마이크, USB 2.0·3.0 대역폭 계산, 2026-12-29 8종">
+<meta property="og:description" content="웹캠은 해상도와 프레임을 짝으로 보고 화각·자동초점·마이크·USB 규격을 확인합니다. 무압축(YUY2) 1080p 30fps는 초당 약 124MB(약 1Gbps)로 USB 2.0(480Mbps)을 넘어 MJPEG로 압축합니다. 대각 78° 화각은 50cm 거리에서 가로 약 71cm, 90°는 약 87cm를 담습니다. 2026-12-29 G마켓 확인 8종(15,000~278,000원, 10만 원 이상 2종)을 소개합니다.">
+<meta property="og:url" content="https://junegear.com/posts/2026-12-29-webcam-resolution-fps-guide.html">
+<meta property="og:image" content="https://junegear.com/assets/img/og/og-tech.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@sourcing_bridge">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "웹캠 해상도·프레임·화각 선택 기준 — 720p·1080p·4K와 30·60fps, 화각(°FOV)·자동초점·마이크, USB 2.0·3.0 대역폭 계산, 2026-12-29 8종", "description": "웹캠은 해상도와 프레임을 짝으로 보고 화각·자동초점·마이크·USB 규격을 확인합니다. 무압축(YUY2) 1080p 30fps는 초당 약 124MB(약 1Gbps)로 USB 2.0(480Mbps)을 넘어 MJPEG로 압축합니다. 대각 78° 화각은 50cm 거리에서 가로 약 71cm, 90°는 약 87cm를 담습니다. 2026-12-29 G마켓 확인 8종(15,000~278,000원, 10만 원 이상 2종)을 소개합니다.", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "ko", "author": {"@type": "Person", "name": "박영준"}, "publisher": {"@type": "Organization", "name": "준의 생활 장비 노트"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://junegear.com/posts/2026-12-29-webcam-resolution-fps-guide.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "화상회의만 하면 1080p 30fps면 충분한가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 줌·팀즈·구글 미트는 영상을 1080p 이하로 압축해 보내므로 1080p 30fps면 대부분 충분합니다. 720p 30fps도 기본 회의는 되지만 글자·자료 화면은 1080p가 선명합니다. 4K는 회의에서 상대방에게 전달되지 않아 차이가 작고, 녹화·편집·화면을 잘라 쓸 때 값어치가 있습니다."}}, {"@type": "Question", "name": "4K 웹캠이 필요한 경우는 언제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "유튜브·강의 영상을 녹화해 편집하거나, 4K로 찍고 화면 일부를 잘라 1080p로 쓸 때입니다. 4K 30fps는 3840×2160으로 약 829만 화소라 1080p(약 207만)보다 4배 많은 정보가 담깁니다. 다만 4K는 보통 30fps까지이고, 60fps가 필요하면 1080p 60fps 모드가 있는 제품을 고릅니다(로지텍 BRIO는 4K 30fps·1080p 최대 60fps·720p 최대 90fps)."}}, {"@type": "Question", "name": "60fps 웹캠을 쓰려면 USB 3.0이 필요한가요?", "acceptedAnswer": {"@type": "Answer", "text": "무압축(YUY2) 1080p 60fps는 초당 약 249MB(약 2Gbps)로 USB 2.0(480Mbps)을 넘어 USB 3.0이 필요합니다. 다만 대부분의 USB 2.0 웹캠은 MJPEG로 압축해 1080p 60fps를 보내므로, 제품 사양에 'USB 2.0에서 1080p 60fps'가 적혀 있는지와 내가 쓰는 앱이 그 모드를 받는지 확인합니다. 4K 30fps도 압축하면 USB 2.0으로 보낼 수 있지만 USB 3.0 포트가 있으면 비트레이트 여유가 커집니다."}}, {"@type": "Question", "name": "화각은 넓을수록 좋은가요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 78°면 50cm 거리에서 가로 약 71cm, 90°면 약 87cm가 담깁니다. 혼자 얼굴 위주로 나오면 65~78°가 깔끔하고, 여럿이 함께 나오거나 책상 위 물건을 비추려면 90° 이상이 편합니다. 100° 이상은 방 배경이 많이 들어와 어수선해 보일 수 있어 배경 흐림 기능이 있는 회의 앱과 함께 씁니다. 화각이 고정인지 조절형인지도 확인합니다(로지텍 BRIO는 65·78·90° 조절, C920 PRO는 78° 고정)."}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="준의 생활 장비 노트" href="https://junegear.com/feed.xml">
+<meta name="naver-site-verification" content="1d2b0e669c86fdebeb286eeb581c755a3676d46c">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D7ZN1CS648"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-D7ZN1CS648');
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">준의 생활 장비 노트</a>
+  <p class="tag">가전·살림·운동 장비, 살 때 확인할 것들</p>
+</header>
+<main>
+<article>
+  <h1>웹캠 해상도·프레임·화각 선택 기준 — 720p·1080p·4K와 30·60fps, 화각(°FOV)·자동초점·마이크, USB 2.0·3.0 대역폭 계산, 2026-12-29 8종</h1>
+  <p class="note">2026-12-29</p>
+  <p class="topic-link"><a href="../topics/tech.html">주제: IT·사무·차량 글 더 보기</a></p>
+  <p class="disclosure">이 포스팅은 애드픽 활동의 일환으로, 이 글의 링크를 통해 구매하실 경우 일정액의 수수료를 받습니다. 이 글의 상품 링크는 애드픽(G마켓) 제휴 링크입니다.</p>
+  <div class="summary">
+    <strong>이 세 가지만 보면 됩니다</strong>
+    <ol>
+      <li><strong>해상도와 프레임은 짝으로 봅니다.</strong> 720p는 약 92만 화소, 1080p는 약 207만, 1440p(QHD)는 약 369만, 4K UHD는 약 829만 화소입니다. 4K는 보통 30fps, 1080p는 60fps까지입니다. 회의·수업은 1080p 30fps, 방송·녹화는 1080p 60fps 또는 4K 30fps입니다.</li>
+      <li><strong>화각(FOV)은 앉는 거리와 함께 봅니다.</strong> 대각 78°면 50cm에서 가로 약 71cm, 90°면 약 87cm가 담깁니다. 혼자 얼굴 위주면 65~78°, 여럿이거나 넓은 책상은 90° 이상이 맞습니다.</li>
+      <li><strong>자동초점·마이크·USB 규격을 확인합니다.</strong> 같은 자리에 앉으면 고정 초점, 움직이거나 물건을 보여 주면 오토포커스가 편합니다. 내장 마이크 수음 거리는 1.2~1.5m이고, 무압축 1080p 60fps·4K는 USB 3.0이 필요합니다.</li>
+    </ol>
+  </div>
+
+  <p>웹캠 사양표에는 1080p, 30fps, 78°, 오토포커스, USB 3.0 같은 숫자와 단어가 나란히 적혀 있습니다. 그런데 해상도와 프레임은 짝으로 정해지고, 화각은 앉는 거리에 따라 담기는 범위가 달라지며, 같은 1080p라도 USB 규격과 압축 방식에 따라 60fps가 되기도 하고 안 되기도 합니다. 1080p 30fps를 압축 없는 YUY2로 보내면 초당 약 124MB(약 1Gbps)로 USB 2.0(480Mbps)의 두 배가 넘어, USB 2.0 웹캠은 보통 MJPEG로 압축해 보냅니다. 이 글은 ① 사기 전 확인 3가지 핵심 비교표 ② 해상도 읽는 법 ③ 프레임과 USB 대역폭 ④ 화각과 설치 거리 ⑤ 자동초점·렌즈·조명 보정 ⑥ 마이크·셔터·거치 ⑦ 용도별 선택표 ⑧ 2026-12-29 확인한 8종 ⑨ 사기 전에 확인할 여섯 줄 ⑩ 자주 묻는 질문 순서로 정리합니다. 가격은 2026-12-29 G마켓 검색 결과의 표시 판매가이고, 수치는 로지텍 제조사 공개 사양, USB·영상 규격 자료를 정리한 것입니다.</p>
+
+  <h2>1. 웹캠 사기 전 확인 3가지 — 핵심 비교표</h2>
+  <p>웹캠을 살 때는 <strong>해상도·프레임, 화각과 앉는 거리, 초점·마이크·USB 규격</strong> 세 가지를 먼저 봅니다. 핵심은 '내가 쓰는 앱과 자리에서 그 사양이 실제로 나오는가'입니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>확인 항목</th><th>최소 기준</th><th>권장 기준</th><th>주의</th></tr></thead>
+    <tbody>
+      <tr><td><strong>해상도·프레임</strong></td><td>720p 30fps</td><td>1080p 30fps(회의·수업), 1080p 60fps(방송·시연)</td><td>최대 해상도와 실제 쓰는 해상도 구분. 4K는 보통 30fps. 앱이 그 해상도·프레임을 받아야 함</td></tr>
+      <tr><td><strong>화각(FOV)</strong></td><td>60° 안팎(혼자)</td><td>78° 안팎(혼자·둘), 90° 이상(여럿·넓은 책상)</td><td>대각선 화각인지 수평 화각인지 확인. 고정인지 조절형인지</td></tr>
+      <tr><td><strong>초점</strong></td><td>고정 초점(늘 같은 자리)</td><td>오토포커스(자리 이동·물건 시연)</td><td>저가형 오토포커스는 초점이 왔다 갔다 하는 포커스 헌팅이 있음</td></tr>
+      <tr><td><strong>마이크</strong></td><td>내장 모노 마이크</td><td>듀얼·노이즈 감소 마이크, 수음 거리 1.2~1.5m</td><td>모니터 위 웹캠은 입에서 0.5m 이상 떨어짐. 중요한 회의는 별도 마이크</td></tr>
+      <tr><td><strong>연결(USB)</strong></td><td>USB 2.0(MJPEG 압축)</td><td>USB 3.0(무압축 1080p 60fps·고비트레이트 4K)</td><td>USB 2.0은 480Mbps, USB 3.0은 5Gbps. 카메라·케이블·포트·앱이 모두 지원해야 함</td></tr>
+      <tr><td><strong>거치·셔터</strong></td><td>모니터 클립</td><td>1/4인치 나사(삼각대)·프라이버시 셔터</td><td>모니터 두께와 노트북 화면 위 눈높이 확인. 셔터가 마이크를 가리지 않게</td></tr>
+      <tr><td><strong>가격대(이 글 8종)</strong></td><td>15,000~34,900원(1~3번)</td><td>48,790~78,760원(4~6번)</td><td>151,050~278,000원(7·8번) 2종. 가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다. 위 수치는 로지텍 제조사 공개 사양과 USB·영상 규격 자료(2026년 확인분)를 정리한 참고값이며 제품마다 다릅니다. 이 글 8종의 가격대는 15,000~278,000원이고 10만 원 이상은 2종(7·8번)입니다. 해상도·화소는 상품명에 표기된 경우만 8절 표에 옮겼고, 표기되지 않은 프레임·화각·초점·마이크·USB 규격은 2~6절의 일반 기준으로 확인합니다.</p>
+
+  <div class="partner">
+    <strong>대표 상품 — 펭카 400만화소 웹캠 줌 스터디 방송용 웹켐 온라인수업 — 34,900원</strong>
+    <p class="note">브랜드 표기 '펭카', 상품명에 '400만화소', '웹캠', '줌', '스터디', '방송용', '온라인수업'이 표기돼 있습니다. 프레임·화각·초점·마이크·USB 규격은 상품명에 없어 표기 미확인입니다. 판매자 펭카, 무료배송. G마켓 검색 표시 상품평 63건·구매 4,157건. 이 글 8종 가운데 구매 수와 상품평이 가장 많아 대표 상품으로 골랐습니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/wBAW8G" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <h2>2. 해상도 읽는 법 — 720p·1080p·1440p·4K와 화소</h2>
+  <p>해상도는 화면을 이루는 점(픽셀)의 수입니다. 720p는 1280×720으로 약 92만 화소, 1080p(FHD)는 1920×1080으로 약 207만 화소, 1440p(QHD·2K)는 2560×1440으로 약 369만 화소, 4K UHD는 3840×2160으로 약 829만 화소입니다. 상품명의 '4K 800만 화소'나 '2K 500만 화소'는 센서 화소를 함께 적은 표기이고, 웹캠이 내보내는 영상은 해상도(예: 3840×2160 또는 2560×1440)로 확인합니다. 해상도가 높을수록 정보가 많지만, 보통 프레임은 낮아집니다. 로지텍 BRIO의 제조사 사양은 Ultra HD(4K) 30fps, 1080p 최대 60fps, 720p 최대 90fps이고, C920 PRO는 1080p 30fps·720p 30fps로 적혀 있습니다. 1080p를 넘는 해상도에는 운영체제 조건(Windows 8.1 이상)이 붙는 제품도 있고, 앱이 그 해상도를 받아야 실제로 나옵니다. 화상회의 앱(줌·팀즈·구글 미트)은 영상을 1080p 이하로 압축해 보내므로, 4K 웹캠을 써도 상대방 화면에서는 차이가 작습니다. 4K는 내 컴퓨터에 녹화해 편집하거나 화면 일부를 잘라 쓸 때 값어치가 있습니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>해상도</th><th>픽셀(가로×세로)</th><th>화소</th><th>보통 최대 프레임</th><th>맞는 용도</th></tr></thead>
+    <tbody>
+      <tr><td><strong>720p HD</strong></td><td>1280×720</td><td>약 92만</td><td>30fps</td><td>가벼운 화상회의·수업, 예산 최소</td></tr>
+      <tr><td><strong>1080p FHD</strong></td><td>1920×1080</td><td>약 207만</td><td>30fps(제품에 따라 60fps)</td><td>회의·면접·수업·방송 기본</td></tr>
+      <tr><td><strong>1440p QHD(2K)</strong></td><td>2560×1440</td><td>약 369만</td><td>30fps</td><td>글자·자료 화면 선명도 여유</td></tr>
+      <tr><td><strong>4K UHD</strong></td><td>3840×2160</td><td>약 829만</td><td>30fps</td><td>녹화·편집·화면 잘라 쓰기</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다. 화소는 가로×세로 픽셀 수를 1만 단위로 반올림한 값입니다. 이 글 8종 가운데 상품명에 해상도·화소가 표기된 제품은 1번(400만화소), 4번(FHD 1080p), 5번(2K 500만화소·QHD1944L), 6번(C920 PRO HD), 7번(4K 800만 화소·UHD2160), 8번(BRIO 4K PRO HD)이고, 2번(칼론 화상캠)과 3번(C270i HD)은 상품명에 해상도 수치가 없어 표기 미확인입니다.</p>
+
+  <h2>3. 프레임(30·60fps)과 USB 대역폭 — 왜 USB 3.0이 필요한가</h2>
+  <p>프레임 속도(fps)는 1초에 몇 장을 찍는지입니다. 30fps는 한 장에 33.3ms, 60fps는 16.7ms, 24fps는 41.7ms, 90fps는 11.1ms입니다. 가만히 앉아 말하는 회의·수업은 30fps로 충분하고, 어두운 방에서는 30fps가 더 밝고 안정적으로 잡히기도 합니다. 손동작이 많은 요리·공예 시연이나 게임 방송처럼 움직임이 빠른 영상은 60fps가 부드럽습니다. 같은 비트레이트에서 60fps는 프레임당 비트가 절반이라 저조도에서 노이즈가 늘 수 있습니다. 대역폭은 영상 한 프레임을 압축 없이 보내는 YUY2(픽셀당 2바이트)로 계산합니다. 1080p 30fps는 초당 약 124MB(약 1Gbps)로 USB 2.0의 이론 대역폭 480Mbps(실사용 약 320Mbps)를 넘습니다. 그래서 USB 2.0 웹캠은 영상을 MJPEG로 압축해 보냅니다. MJPEG는 원본의 1/10~1/20로 줄여 1080p 30fps가 30~50Mbps 정도이고, USB 2.0으로도 충분합니다. USB 3.0(5Gbps, 실사용 약 3.2Gbps)은 무압축 1080p 60fps나 고비트레이트 4K에 여유를 줍니다. 다만 USB 3.0 포트에 꽂아도 카메라·케이블·드라이버·앱이 모두 그 모드를 지원해야 합니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>해상도·프레임</th><th>YUY2(무압축) 데이터율</th><th>USB 2.0(480Mbps)</th><th>비고</th></tr></thead>
+    <tbody>
+      <tr><td><strong>720p 30fps</strong></td><td>약 55.3MB/s · 0.44Gbps</td><td>한계 안</td><td>USB 2.0에서도 무압축 가능한 수준</td></tr>
+      <tr><td><strong>1080p 30fps</strong></td><td>약 124.4MB/s · 1.00Gbps</td><td>초과</td><td>USB 2.0에서는 MJPEG 압축 필요</td></tr>
+      <tr><td><strong>1080p 60fps</strong></td><td>약 248.8MB/s · 1.99Gbps</td><td>초과</td><td>무압축은 USB 3.0. MJPEG면 USB 2.0도 가능</td></tr>
+      <tr><td><strong>1440p 30fps</strong></td><td>약 221.2MB/s · 1.77Gbps</td><td>초과</td><td>압축 또는 USB 3.0</td></tr>
+      <tr><td><strong>4K 30fps</strong></td><td>약 497.7MB/s · 3.98Gbps</td><td>초과</td><td>무압축은 USB 3.0 한계에 근접. 실사용은 MJPEG·H.264 압축</td></tr>
+      <tr><td><strong>4K 60fps</strong></td><td>약 995.3MB/s · 7.96Gbps</td><td>초과</td><td>무압축은 USB 3.2 Gen 2 이상 필요</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다. YUY2 데이터율은 가로×세로×프레임×2바이트로 계산한 값이고, USB 프로토콜 오버헤드·시스템 손실은 빼지 않았습니다. MB/s×8=Mbps입니다. USB 2.0은 이론 480Mbps·실사용 약 320Mbps, USB 3.0(USB 3.2 Gen 1)은 5Gbps·실사용 약 3.2Gbps입니다. 4K도 MJPEG·H.264로 압축하면 USB 2.0으로 보낼 수 있지만, 압축 지연과 빠른 움직임에서의 화질 손실이 생길 수 있습니다.</p>
+
+  <h2>4. 화각(FOV)과 설치 거리 — 50·70·100cm에 담기는 폭</h2>
+  <p>화각은 카메라가 한 번에 담는 범위를 각도로 나타낸 값입니다. 사양표에는 대각선 화각이 대표값으로 적히는 경우가 많고, 수평·수직 화각이 따로 나오기도 합니다. 예를 들어 로지텍 BRIO의 대각 90° 설정은 수평 82.1°·수직 52.2°이고, 78°·65°로 조절할 수 있습니다(Logi Tune 필요). C920 PRO는 대각 78° 고정, BRIO 100은 58.9°입니다. 화각이 크면 같은 거리에서 더 넓게 담기고, 작으면 얼굴이 크게 나옵니다. 대각 화각으로 16:9 화면의 가로×세로 폭을 계산하면 표와 같습니다. 혼자 얼굴과 어깨 위주로 나오려면 65~78°가 깔끔하고, 옆 사람이나 책상 위 물건까지 보여 주려면 90° 이상이 편합니다. 110° 이상은 여럿이 나오는 회의나 넓은 공간에 유리하지만, 1인용으로 쓰면 방 배경이 많이 들어와 어수선해 보일 수 있습니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>대각 화각</th><th>50cm 거리(가로×세로)</th><th>70cm 거리</th><th>100cm 거리</th><th>제조사 표기 예</th></tr></thead>
+    <tbody>
+      <tr><td><strong>58.9°</strong></td><td>약 49×28cm</td><td>약 69×39cm</td><td>약 98×55cm</td><td>로지텍 BRIO 100(고정)</td></tr>
+      <tr><td><strong>60°</strong></td><td>약 50×28cm</td><td>약 70×40cm</td><td>약 101×57cm</td><td>로지텍 C270 계열(제조사 표기 55~60°)</td></tr>
+      <tr><td><strong>65°</strong></td><td>약 56×31cm</td><td>약 78×44cm</td><td>약 111×63cm</td><td>로지텍 BRIO 65° 설정</td></tr>
+      <tr><td><strong>78°</strong></td><td>약 71×40cm</td><td>약 99×56cm</td><td>약 141×79cm</td><td>로지텍 C920 PRO(고정), BRIO 78° 설정</td></tr>
+      <tr><td><strong>90°</strong></td><td>약 87×49cm</td><td>약 122×69cm</td><td>약 174×98cm</td><td>로지텍 BRIO 90° 설정</td></tr>
+      <tr><td><strong>100°</strong></td><td>약 104×58cm</td><td>약 145×82cm</td><td>약 208×117cm</td><td>넓은 화각 제품</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다. 표는 대각 화각으로 16:9 화면의 대각선 길이(2×거리×tan(화각÷2))를 구해 가로·세로로 나눈 이론값이고, 실제 렌즈 왜곡·크롭·디지털 보정에 따라 달라집니다. 얼굴 폭을 15cm로 보면 78°·50cm에서 화면 가로 폭의 약 21%(1080p에서 약 408px), 100cm에서는 약 11%(약 204px)를 차지합니다. 디지털 줌(예: BRIO 5x)은 화면 일부를 확대하는 방식이라 렌즈의 화각 조절과 다릅니다.</p>
+
+  <h2>5. 자동초점·고정 초점·렌즈·조명 보정</h2>
+  <p>초점 방식은 두 가지입니다. 고정 초점은 모니터 앞 정해진 거리에서 초점을 다시 맞출 일이 없어 안정적입니다. 오토포커스는 자리를 옮기거나 물건을 카메라 가까이 들어 보여 줄 때 초점을 다시 잡습니다. 다만 저가형 오토포커스는 초점을 못 잡고 화면이 흐려졌다 선명해졌다 하는 '포커스 헌팅'이 생길 수 있습니다. 로지텍 BRIO 100은 고정 초점(2MP·4매 유리 렌즈·반사방지 코팅·RightLight 2), C920 PRO는 오토포커스(5매 유리 렌즈·RightLight 2·좌우 듀얼 스테레오 마이크), BRIO는 오토포커스(유리 렌즈·13MP 센서·RightLight 3·디지털 줌 5x)입니다. 조명 보정 기능은 밝기가 부족하거나 역광일 때 화면을 보정해 주며, 기능 이름이 비슷해도 세대에 따라 동작이 다릅니다. BRIO 사양에는 야간 시야(night vision)가 없다고 적혀 있어, 어두운 방에서는 카메라보다 얼굴 앞쪽 조명(링라이트·소프트박스)을 먼저 손보는 편이 화질 체감이 큽니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>초점 유형</th><th>맞는 사용</th><th>주의</th><th>제조사 사양 예</th></tr></thead>
+    <tbody>
+      <tr><td><strong>고정 초점</strong></td><td>늘 같은 자리에 앉는 회의·수업·면접</td><td>초점 흔들림이 없음. 카메라 가까이 든 물건은 흐릿</td><td>로지텍 BRIO 100(58.9°·모노 마이크·셔터), C270 계열</td></tr>
+      <tr><td><strong>오토포커스</strong></td><td>자리를 옮기거나 물건을 들어 보여 주는 수업·시연·방송</td><td>저가형은 포커스 헌팅이 있음. 초점 거리(최소 거리) 확인</td><td>로지텍 C920 PRO(78° 고정), BRIO(대각 90·78·65° 조절)</td></tr>
+      <tr><td><strong>렌즈·조명 보정</strong></td><td>역광·어두운 방</td><td>기능 이름보다 조명이 화질 체감이 큰 경우 많음</td><td>C920 PRO 5매 유리·RightLight 2, BRIO 13MP 센서·RightLight 3·야간 시야 없음</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다. 표의 제조사 사양은 로지텍 지원 페이지·제품 페이지 공개 사양을 옮긴 것이며, 같은 모델명이라도 리비전·판매 지역에 따라 부속·표기가 다를 수 있습니다. 이 글 8종의 초점·렌즈·조명 보정은 상품명에 없어 표기 미확인이며, 위 예시는 같은 계열 제품의 공개 사양입니다.</p>
+
+  <h2>6. 마이크·프라이버시 셔터·거치 — 모니터 위에서 입까지 거리</h2>
+  <p>웹캠 내장 마이크는 편하지만 한계가 있습니다. 마이크는 입에서 반 미터 넘게 떨어진 모니터 위에 있어 소리가 울리거나 주변 소음이 함께 잡힙니다. 로지텍 웹캠의 마이크 수음 거리는 BRIO 100이 최대 1.22m(4피트), C270이 최대 1.5m(5피트)이고, 모델에 따라 모노·스테레오·듀얼 빔포밍으로 나뉩니다. 가끔 하는 회의는 내장 마이크로 충분하지만, 유튜브 녹음이나 중요한 발표가 잦다면 웹캠 마이크를 보조로 두고 별도 USB 마이크를 씁니다. 프라이버시 셔터는 쓰지 않을 때 렌즈를 가리는 덮개입니다. BRIO 100은 통합 셔터가 있고, C270에는 없습니다. 셔터를 닫거나 열 때 내장 마이크를 가리지 않게 합니다. 거치는 모니터 클립이 기본이고, 대부분 1/4인치 20 나사로 삼각대에 달 수 있습니다. 모니터 위에 걸면 노트북 내장 카메라보다 눈높이에 가깝고, 클립 크기는 모니터 두께와 맞는지 확인합니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>항목</th><th>확인할 것</th><th>공개 사양 예</th></tr></thead>
+    <tbody>
+      <tr><td><strong>마이크 유형</strong></td><td>모노·스테레오·듀얼 빔포밍, 노이즈 감소 표기</td><td>BRIO 2개(전방향), C920 PRO 좌우 듀얼 스테레오, BRIO 100 모노, C270 노이즈 감소 모노</td></tr>
+      <tr><td><strong>수음 거리</strong></td><td>최대 수음 거리. 모니터 위는 입에서 0.5m 이상 떨어짐</td><td>BRIO 100 최대 1.22m, C270 최대 1.5m, 로지텍 웹캠 마이크 1~1.22m</td></tr>
+      <tr><td><strong>프라이버시 셔터</strong></td><td>렌즈 덮개 유무. 셔터가 마이크를 가리지 않는지</td><td>BRIO 100 통합 셔터. C270 없음</td></tr>
+      <tr><td><strong>거치</strong></td><td>모니터 클립, 1/4인치 20 나사, 클립을 접어 선반에 올리기</td><td>BRIO 100 범용 클립·75g·케이블 1.5m(또는 2m) USB-A</td></tr>
+      <tr><td><strong>연결 단자</strong></td><td>USB-A·USB-C, 케이블 길이·분리형 여부</td><td>USB-A 포트만 있는 PC는 USB-C 웹캠에 어댑터·케이블 확인</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다. 표는 로지텍 지원 페이지·제품 페이지 공개 사양과 공개 비교 자료를 정리한 것이며 제품마다 다릅니다. 이 글 8종 가운데 4번 로지텍 BRIO 100은 상품명에 '내장마이크'가 표기돼 있고, 나머지 제품은 마이크 유무·유형이 상품명에 없어 표기 미확인입니다. 이 글 8종의 배송비는 4번 2,500원, 8번 3,000원, 나머지 6종 무료배송입니다.</p>
+
+  <h2>7. 용도별 웹캠 선택표 — 회의·수업·방송·녹화</h2>
+  <p>용도를 먼저 정하면 해상도·프레임·화각·초점이 자연스럽게 좁혀집니다. 1:1 회의와 화상면접은 1080p 30fps·화각 65~78°·고정 또는 오토포커스로 충분합니다. 온라인 수업이나 자료를 비추는 일이 있으면 오토포커스와 78° 안팎이 편합니다. 라이브 방송·강의 촬영은 손동작이 많으면 1080p 60fps, 고정된 강의를 녹화해 편집하면 4K 30fps가 맞습니다. 여럿이 함께 나오는 회의는 90° 이상 화각에 1080p 이상이 필요합니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>용도</th><th>해상도·프레임</th><th>화각</th><th>초점</th><th>이 글 8종 가격대</th></tr></thead>
+    <tbody>
+      <tr><td><strong>1:1 회의·화상면접</strong></td><td>1080p 30fps</td><td>65~78°</td><td>고정 또는 오토</td><td>15,000~48,790원(2~4번)</td></tr>
+      <tr><td><strong>온라인 수업·자료 비추기</strong></td><td>1080p 30fps</td><td>78° 안팎</td><td>오토포커스</td><td>48,790~78,760원(4~6번)</td></tr>
+      <tr><td><strong>라이브 방송·강의 촬영</strong></td><td>1080p 60fps 또는 4K 30fps</td><td>78~90°</td><td>오토포커스</td><td>78,760~278,000원(6~8번)</td></tr>
+      <tr><td><strong>녹화 후 편집·화면 자르기</strong></td><td>4K 30fps</td><td>화각 조절·넓은 편</td><td>오토포커스</td><td>151,050~278,000원(7·8번)</td></tr>
+      <tr><td><strong>여럿이 함께 나오는 회의</strong></td><td>1080p 이상</td><td>90° 이상</td><td>오토포커스</td><td>78,760~278,000원(6~8번)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다. 표는 공개 비교 자료의 용도별 권장 범위를 정리한 일반 기준이고, 가격대는 이 글 8종의 상품명 표기 해상도·가격을 묶은 것입니다. 모든 제품의 프레임·화각·초점이 상품명에 표기돼 있지는 않아, 실제 사양은 판매 페이지의 상품정보 제공고시와 제조사 사양표에서 확인합니다.</p>
+
+  <h2>8. 2026-12-29 확인한 웹캠 8종</h2>
+  <p class="note">가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다. 아래 8종 모두 G마켓 제휴 링크(애드픽)이고, 가격은 G마켓 검색 결과의 표시 판매가입니다. 상품명에 표기된 해상도·화소·모델명·기능만 옮겼고, 프레임·화각·초점·마이크·USB 규격은 상품명에 없어 표기 미확인입니다. 최저가는 2번 15,000원, 최고가는 8번 278,000원이고, 10만 원 이상은 2종(7·8번)입니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>번호·제품</th><th>표기(상품명)</th><th>판매가(원가·할인)</th><th>상품평·구매</th><th>판매자·배송</th></tr></thead>
+    <tbody>
+      <tr><td>1 400만화소 웹캠 줌 스터디 방송용 웹켐 온라인수업</td><td>펭카·400만화소·줌·스터디·방송용·온라인수업</td><td>34,900원 (원가 표기 없음)</td><td>63·4,157</td><td>펭카 · 무료배송</td></tr>
+      <tr><td>2 칼론 화상캠 웹캠 화상카메라 PC캠 데스크탑 PC 노트북 컴퓨터 교육 강의 화상회의 방송 USB 웹카메라</td><td>칼론·화상캠·웹캠·화상카메라·PC캠·USB 웹카메라</td><td>15,000원 (원가 표기 없음)</td><td>31·1,201</td><td>컴길 · 무료배송</td></tr>
+      <tr><td>3 로지텍 HD웹캠 C270i 병행 박스상품</td><td>로지텍·HD웹캠·C270i·병행 박스상품</td><td>26,500원 (28,000원·5%)</td><td>12·1,413</td><td>pcgamemall · 무료배송</td></tr>
+      <tr><td>4 (국내정품) 로지텍 BRIO 100 웹캠 3컬러 FHD 1080p 가성비 방송용 캠 내장마이크</td><td>로지텍·BRIO 100·3컬러·FHD 1080p·내장마이크·국내정품</td><td>48,790원 (51,900원·5%)</td><td>6·544</td><td>KH프라자 · 배송비 2,500원</td></tr>
+      <tr><td>5 너츠 2K 500만화소 고화질 웹캠 QHD1944L</td><td>너츠·2K·500만화소·고화질 웹캠·QHD1944L</td><td>54,150원 (57,000원·5%)</td><td>4·711</td><td>NUTZ너츠 · 무료배송</td></tr>
+      <tr><td>6 로지텍 C920 PRO HD 웹캠 병행 박스상품</td><td>로지텍·C920 PRO·HD 웹캠·병행 박스상품</td><td>78,760원 (83,000원·5%)</td><td>7·1,086</td><td>pcgamemall · 무료배송</td></tr>
+      <tr><td>7 너츠 4K 800만 화소 고화질 웹캠 NUTZ UHD2160</td><td>너츠·4K·800만 화소·NUTZ UHD2160</td><td>151,050원 (159,000원·5%)</td><td>2·195</td><td>NUTZ너츠 · 무료배송</td></tr>
+      <tr><td>8 로지텍 BRIO 4K PRO HD 웹캠/웹카메라 국내 당일발송</td><td>로지텍·BRIO 4K PRO·HD 웹캠·국내 당일발송</td><td>278,000원 (원가 표기 없음)</td><td>2·236</td><td>DELESHOP · 배송비 3,000원</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다. '표기(상품명)'는 G마켓 검색 결과 상품명에 적힌 문구만 옮긴 것이며, 프레임·화각·초점·마이크·USB 규격은 상품명에 없어 표기 미확인입니다. 상품평·구매 수는 G마켓 검색 결과에 표시된 값입니다. 1번은 1절 표 직후 대표 상품 카드와 같은 제품입니다.</p>
+
+  <div class="partner">
+    <strong>칼론 화상캠 웹캠 화상카메라 PC캠 데스크탑 PC 노트북 컴퓨터 교육 강의 화상회의 방송 USB 웹카메라 — 15,000원</strong>
+    <p class="note">상품명에 '칼론', '화상캠', '웹캠', '화상카메라', 'PC캠', '데스크탑', '노트북', '교육', '강의', '화상회의', '방송', 'USB 웹카메라'가 표기돼 있습니다. 해상도(화소)·프레임·화각·초점·마이크·USB 규격은 상품명에 없어 표기 미확인입니다. 판매자 컴길, 무료배송(12/31 도착보장). G마켓 검색 표시 상품평 31건·구매 1,201건. 이 글 8종 가운데 최저가입니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/UuxlGi" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>로지텍 HD웹캠 C270i 병행 박스상품 — 26,500원 (원가 28,000원)</strong>
+    <p class="note">상품명에 '로지텍', 'HD웹캠', 'C270i', '병행 박스상품'이 표기돼 있습니다. 해상도·프레임·화각·마이크는 상품명에 없어 표기 미확인입니다(제조사 C270 공개 사양: 720p/30fps·고정 초점·노이즈 감소 모노 마이크·최대 1.5m·화각 55~60°). 판매자 pcgamemall, 무료배송. G마켓 검색 표시 상품평 12건·구매 1,413건. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/pwZeBN" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>(국내정품) 로지텍 BRIO 100 웹캠 3컬러 FHD 1080p 가성비 방송용 캠 내장마이크 — 48,790원 (원가 51,900원)</strong>
+    <p class="note">상품명에 '로지텍', 'BRIO 100', '3컬러', 'FHD 1080p', '가성비', '방송용 캠', '내장마이크', '국내정품'이 표기돼 있습니다. 프레임·화각·초점 방식은 상품명에 없어 표기 미확인입니다(제조사 공개 사양: 1080p/30fps·고정 초점·대각 58.9°·모노 마이크 최대 1.22m·프라이버시 셔터·RightLight 2). 판매자 KH프라자, 배송비 2,500원. G마켓 검색 표시 상품평 6건·구매 544건. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/wB5yXk" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>너츠 2K 500만화소 고화질 웹캠 QHD1944L — 54,150원 (원가 57,000원)</strong>
+    <p class="note">상품명에 '너츠', '2K', '500만화소', '고화질 웹캠', 'QHD1944L'이 표기돼 있습니다. 프레임·화각·초점·마이크·USB 규격은 상품명에 없어 표기 미확인입니다. 판매자 NUTZ너츠, 무료배송. G마켓 검색 표시 상품평 4건·구매 711건. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/Qgoez3" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>로지텍 C920 PRO HD 웹캠 병행 박스상품 — 78,760원 (원가 83,000원)</strong>
+    <p class="note">상품명에 '로지텍', 'C920 PRO', 'HD 웹캠', '병행 박스상품'이 표기돼 있습니다. 프레임·화각·초점은 상품명에 없어 표기 미확인입니다(제조사 공개 사양: 1080p/30fps·78° 고정·오토포커스·좌우 듀얼 스테레오 마이크·5매 유리 렌즈·RightLight 2). 판매자 pcgamemall, 무료배송. G마켓 검색 표시 상품평 7건·구매 1,086건. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/CyjKeP" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>너츠 4K 800만 화소 고화질 웹캠 NUTZ UHD2160 — 151,050원 (원가 159,000원)</strong>
+    <p class="note">상품명에 '너츠', '4K', '800만 화소', '고화질 웹캠', 'NUTZ UHD2160'이 표기돼 있습니다. 프레임·화각·초점·마이크·USB 규격은 상품명에 없어 표기 미확인입니다. 판매자 NUTZ너츠, 무료배송. G마켓 검색 표시 상품평 2건·구매 195건. 10만 원 이상 2종 가운데 하나입니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/2qNusz" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>로지텍 BRIO 4K PRO HD 웹캠/웹카메라 국내 당일발송 — 278,000원</strong>
+    <p class="note">상품명에 '로지텍', 'BRIO 4K PRO', 'HD 웹캠', '웹카메라', '국내 당일발송'이 표기돼 있습니다. 프레임·화각·초점은 상품명에 없어 표기 미확인입니다(제조사 공개 사양: 4K UHD 30fps·1080p 최대 60fps·720p 최대 90fps·대각 90°/78°/65° 조절·오토포커스·2개 전방향 마이크·RightLight 3). 판매자 DELESHOP, 배송비 3,000원. G마켓 검색 표시 상품평 2건·구매 236건. 이 글 8종 가운데 최고가이자 10만 원 이상 2종 가운데 하나입니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/9HnYM9" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <h2>9. 사기 전에 확인할 여섯 줄</h2>
+  <ul>
+    <li><strong>해상도·프레임</strong> — 720p 약 92만·1080p 약 207만·1440p 약 369만·4K 약 829만 화소. 4K는 보통 30fps, 1080p는 60fps까지. 회의는 1080p 30fps, 방송·녹화는 1080p 60fps·4K 30fps.</li>
+    <li><strong>화각과 거리</strong> — 대각 78°면 50cm에서 가로 약 71cm, 90°면 약 87cm. 혼자 65~78°, 여럿·넓은 책상은 90° 이상. 대각·수평 화각 구분.</li>
+    <li><strong>초점</strong> — 같은 자리에 앉으면 고정 초점, 자리를 옮기거나 물건을 보여 주면 오토포커스. 저가형 오토포커스의 포커스 헌팅 확인.</li>
+    <li><strong>마이크</strong> — 내장 마이크 수음 거리 1.2~1.5m. 모니터 위는 입에서 0.5m 이상 떨어져 보조용으로 보고, 중요한 회의·녹음은 별도 USB 마이크.</li>
+    <li><strong>USB 대역폭</strong> — 무압축(YUY2) 1080p 30fps 약 1Gbps·1080p 60fps 약 2Gbps·4K 30fps 약 4Gbps. USB 2.0(480Mbps)은 MJPEG 압축, 무압축·고비트레이트는 USB 3.0(5Gbps).</li>
+    <li><strong>거치·셔터</strong> — 모니터 클립·1/4인치 20 나사·프라이버시 셔터 확인. 모니터 위 눈높이에 맞추고 셔터가 마이크를 가리지 않게 합니다.</li>
+  </ul>
+  <p class="note">가격은 2026-12-29 G마켓 기준이며 변동될 수 있습니다. 이 글은 공개 자료와 제조사·판매처 안내를 정리한 것이며 자체 사용 후기가 아닙니다. 함께 보면 좋은 글: 보조배터리 용량은 <a href="2026-12-14-power-bank.html">보조배터리 5종 — 용량(mAh)·PD 출력·무게 기준</a>, 보조배터리 충전 횟수는 <a href="2026-12-15-power-bank-charge-count.html">보조배터리 충전 횟수 — 5,000mAh 1회, 10,000mAh 2회, 30,000mAh 6회</a>, 모니터 시청 거리는 <a href="2026-12-18-monitor-size-distance.html">모니터 크기별 시청 거리 — 24·27·32·34인치 실측과 책상 깊이 기준</a>, USB 허브 전력은 <a href="2026-12-25-usb-hub-powered-vs-unpowered.html">USB 허브 유전원 vs 무전원 차이 — 포트별 전력 계산(USB 2.0·3.0·PD)과 연결 기기별 선택 기준</a>, 모니터 주사율은 <a href="2026-12-24-monitor-refresh-rate-guide.html">모니터 주사율 60Hz·120Hz·144Hz·240Hz 차이 — 프레임 시간(ms) 계산과 케이블·용도별 선택</a>, USB-C 충전기는 <a href="2026-12-17-usb-c-charger-wattage.html">USB-C 충전기 몇 W 사야 하나 — 폰 25W·노트북 65W, 하나로 충전할 때 합산</a>에서 다뤘습니다.</p>
+
+  <h2>10. 자주 묻는 질문</h2>
+  <h3>화상회의만 하면 1080p 30fps면 충분한가요?</h3>
+  <p>네. 줌·팀즈·구글 미트는 영상을 1080p 이하로 압축해 보내므로 1080p 30fps면 대부분 충분합니다. 720p 30fps도 기본 회의는 되지만 글자·자료 화면은 1080p가 선명합니다. 4K는 회의에서 상대방에게 전달되지 않아 차이가 작고, 녹화·편집·화면을 잘라 쓸 때 값어치가 있습니다.</p>
+  <h3>4K 웹캠이 필요한 경우는 언제인가요?</h3>
+  <p>유튜브·강의 영상을 녹화해 편집하거나, 4K로 찍고 화면 일부를 잘라 1080p로 쓸 때입니다. 4K 30fps는 3840×2160으로 약 829만 화소라 1080p(약 207만)보다 4배 많은 정보가 담깁니다. 다만 4K는 보통 30fps까지이고, 60fps가 필요하면 1080p 60fps 모드가 있는 제품을 고릅니다(로지텍 BRIO는 4K 30fps·1080p 최대 60fps·720p 최대 90fps).</p>
+  <h3>60fps 웹캠을 쓰려면 USB 3.0이 필요한가요?</h3>
+  <p>무압축(YUY2) 1080p 60fps는 초당 약 249MB(약 2Gbps)로 USB 2.0(480Mbps)을 넘어 USB 3.0이 필요합니다. 다만 대부분의 USB 2.0 웹캠은 MJPEG로 압축해 1080p 60fps를 보내므로, 제품 사양에 'USB 2.0에서 1080p 60fps'가 적혀 있는지와 내가 쓰는 앱이 그 모드를 받는지 확인합니다. 4K 30fps도 압축하면 USB 2.0으로 보낼 수 있지만 USB 3.0 포트가 있으면 비트레이트 여유가 커집니다.</p>
+  <h3>화각은 넓을수록 좋은가요?</h3>
+  <p>아닙니다. 78°면 50cm 거리에서 가로 약 71cm, 90°면 약 87cm가 담깁니다. 혼자 얼굴 위주로 나오면 65~78°가 깔끔하고, 여럿이 함께 나오거나 책상 위 물건을 비추려면 90° 이상이 편합니다. 100° 이상은 방 배경이 많이 들어와 어수선해 보일 수 있어 배경 흐림 기능이 있는 회의 앱과 함께 씁니다. 화각이 고정인지 조절형인지도 확인합니다(로지텍 BRIO는 65·78·90° 조절, C920 PRO는 78° 고정).</p>
+
+  <nav class="related" aria-label="관련 글">
+  <h2>관련 글</h2>
+  <ul>
+    <li><a href="2026-12-14-power-bank.html">보조배터리 5종 — 용량(mAh)·PD 출력·무게 기준</a></li>
+    <li><a href="2026-12-15-power-bank-charge-count.html">보조배터리 충전 횟수 — 5,000mAh 1회, 10,000mAh 2회, 30,000mAh 6회</a></li>
+    <li><a href="2026-12-18-monitor-size-distance.html">모니터 크기별 시청 거리 — 24·27·32·34인치 실측과 책상 깊이 기준</a></li>
+    <li><a href="2026-12-25-usb-hub-powered-vs-unpowered.html">USB 허브 유전원 vs 무전원 차이 — 포트별 전력 계산(USB 2.0·3.0·PD)과 연결 기기별 선택 기준</a></li>
+    <li><a href="2026-12-24-monitor-refresh-rate-guide.html">모니터 주사율 60Hz·120Hz·144Hz·240Hz 차이 — 프레임 시간(ms) 계산과 케이블·용도별 선택</a></li>
+  </ul>
+  </nav>
+</article>
+</main>
+<footer>
+  <p><a href="../about.html">사이트 소개</a> · <a href="../contact.html">문의</a> · <a href="../privacy.html">개인정보처리방침</a></p>
+  <p>이 사이트의 일부 링크는 애드픽 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
+</footer>
+</body>
+</html>
