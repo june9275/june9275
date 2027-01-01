@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4280625501353858" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>가정용 NAS(2베이·4베이) 선택 기준 — RAID1·SHR 실사용 용량 계산, CPU·RAM·1GbE vs 2.5GbE, 24시간 구동 월 전기세, 외장하드·클라우드 구독(구글 원·iCloud+) 3년 유지비 본전 비교와 2027-01-02 8종 | 준의 생활 장비 노트</title>
+<meta name="description" content="가정용 NAS는 베이 수(2·4베이)·RAID1/SHR 실사용 용량·CPU/RAM·1GbE vs 2.5GbE로 고릅니다. 24시간 구동 월 전기세는 1,773~5,414원(1구간)이고, 2TB 구독 3년(42.8만~50.4만 원) 대비 NAS 2베이(하드 포함 약 85만 원)의 본전은 약 6~7년, 5~6TB 구독과 비교하면 1.7~2.7년입니다. 2027-01-02 G마켓 8종(231,730~1,146,320원).">
+<link rel="canonical" href="https://junegear.com/posts/2027-01-02-nas-home-server-guide.html">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="준의 생활 장비 노트">
+<meta property="og:title" content="가정용 NAS(2베이·4베이) 선택 기준 — RAID1·SHR 실사용 용량 계산, CPU·RAM·1GbE vs 2.5GbE, 24시간 구동 월 전기세, 외장하드·클라우드 구독(구글 원·iCloud+) 3년 유지비 본전 비교와 2027-01-02 8종">
+<meta property="og:description" content="가정용 NAS는 베이 수(2·4베이)·RAID1/SHR 실사용 용량·CPU/RAM·1GbE vs 2.5GbE로 고릅니다. 24시간 구동 월 전기세는 1,773~5,414원(1구간)이고, 2TB 구독 3년(42.8만~50.4만 원) 대비 NAS 2베이(하드 포함 약 85만 원)의 본전은 약 6~7년, 5~6TB 구독과 비교하면 1.7~2.7년입니다. 2027-01-02 G마켓 8종(231,730~1,146,320원).">
+<meta property="og:url" content="https://junegear.com/posts/2027-01-02-nas-home-server-guide.html">
+<meta property="og:image" content="https://junegear.com/assets/img/og/og-tech.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@sourcing_bridge">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "가정용 NAS(2베이·4베이) 선택 기준 — RAID1·SHR 실사용 용량 계산, CPU·RAM·1GbE vs 2.5GbE, 24시간 구동 월 전기세, 외장하드·클라우드 구독(구글 원·iCloud+) 3년 유지비 본전 비교와 2027-01-02 8종", "description": "가정용 NAS는 베이 수(2·4베이)·RAID1/SHR 실사용 용량·CPU/RAM·1GbE vs 2.5GbE로 고릅니다. 24시간 구동 월 전기세는 1,773~5,414원(1구간)이고, 2TB 구독 3년(42.8만~50.4만 원) 대비 NAS 2베이(하드 포함 약 85만 원)의 본전은 약 6~7년, 5~6TB 구독과 비교하면 1.7~2.7년입니다. 2027-01-02 G마켓 8종(231,730~1,146,320원).", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "inLanguage": "ko", "author": {"@type": "Person", "name": "박영준"}, "publisher": {"@type": "Organization", "name": "준의 생활 장비 노트"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://junegear.com/posts/2027-01-02-nas-home-server-guide.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "2베이와 4베이 중 가정용은 무엇이 맞나요?", "acceptedAnswer": {"@type": "Answer", "text": "휴대폰 사진·문서 백업과 가족 파일 공유가 주 용도라면 2베이(RAID1)로 충분합니다. 실사용 용량이 4TB(4TB×2) 또는 8TB(8TB×2)이고, 2베이 모델이 3만 원대 후반~50만 원대로 4베이보다 저렴하며 소음·소비전력도 낮습니다. 4K 영상·홈캠 여러 대 녹화·미디어 서버처럼 용량이 계속 늘면 4베이(RAID5·SHR)로 가고, 빈 베이에 디스크를 추가해 용량을 늘릴 수 있습니다."}}, {"@type": "Question", "name": "3년 쓰면 클라우드 구독과 NAS 중 무엇이 싸나요?", "acceptedAnswer": {"@type": "Answer", "text": "2TB만 필요하면 iCloud+ 2TB(3년 504,000원)나 Google AI Plus 2TB(3년 428,400원)가 NAS 2베이(하드 4TB×2 포함 3년 936,591~1,054,780원)보다 저렴하고, 본전까지 약 6~7년이 걸립니다. 5TB·6TB 구독(3년 1,044,000~1,584,000원)과 비교하면 NAS 2베이(4TB)가 3년 안에 더 저렴하고, 본전은 1.7~2.7년으로 짧아집니다."}}, {"@type": "Question", "name": "NAS를 24시간 켜 두면 전기세가 얼마나 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 4분기 주택용 저압 요금 1구간(151.0원/kWh) 기준으로 공개 소비전력 16~22W인 2베이 모델은 월 1,773~2,348원, 32~50W인 4베이 모델은 월 3,524~5,414원입니다. 3구간이면 2베이 4,252~5,631원, 4베이 8,448~12,985원까지 올라갑니다. HDD 절전 모드를 켜면 하드디스크가 대기 상태(4~6W대)로 내려가 전기세를 줄일 수 있습니다."}}, {"@type": "Question", "name": "하드디스크는 아무거나 꽂아도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "제조사가 호환 목록을 따로 안내하므로 구매 전에 확인하는 편이 안전합니다(특히 시놀로지는 호환 드라이브 목록 확인을 권장). ipTIME은 3.5인치·2.5인치 SATA HDD 가운데 CMR 기록방식을 권장합니다. NAS는 24시간 돌아가므로 일반 데스크탑용보다 NAS용 하드디스크(Seagate IronWolf, WD Red 등)가 진동·발열·내구 면에서 유리하고, RAID를 구성하면 같은 용량·같은 모델로 맞추는 것이 좋습니다."}}]}</script>
+<link rel="alternate" type="application/rss+xml" title="준의 생활 장비 노트" href="https://junegear.com/feed.xml">
+<meta name="naver-site-verification" content="1d2b0e669c86fdebeb286eeb581c755a3676d46c">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D7ZN1CS648"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-D7ZN1CS648');
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">준의 생활 장비 노트</a>
+  <p class="tag">가전·살림·운동 장비, 살 때 확인할 것들</p>
+</header>
+<main>
+<article>
+  <h1>가정용 NAS(2베이·4베이) 선택 기준 — RAID1·SHR 실사용 용량 계산, CPU·RAM·1GbE vs 2.5GbE, 24시간 구동 월 전기세, 외장하드·클라우드 구독(구글 원·iCloud+) 3년 유지비 본전 비교와 2027-01-02 8종</h1>
+  <p class="note">2027-01-02</p>
+  <p class="topic-link"><a href="../topics/tech.html">주제: IT·사무·차량 글 더 보기</a></p>
+  <p class="disclosure">이 포스팅은 애드픽 활동의 일환으로, 이 글의 링크를 통해 구매하실 경우 일정액의 수수료를 받습니다. 이 글의 상품 링크는 애드픽(G마켓) 제휴 링크입니다.</p>
+  <div class="summary">
+    <strong>이 세 가지만 보면 됩니다</strong>
+    <ol>
+      <li><strong>베이 수는 2베이(RAID1·미러링)와 4베이(RAID5·SHR)로 갈리고, 실사용 용량은 원시 용량의 절반(RAID1) 또는 4분의 3(RAID5)입니다.</strong> 4TB 하드디스크 2개를 2베이에 RAID1으로 꽂으면 실사용은 4TB(약 3.6TiB), 4TB 4개를 4베이에 RAID5로 꽂으면 12TB(약 10.9TiB)입니다. 4TB 하드디스크의 표기 용량은 4TB지만 윈도우·탐색기에서는 약 3.6TiB로 보입니다.</li>
+      <li><strong>CPU·RAM·네트워크 포트를 봅니다 — 1GbE는 이론 125MB/s, 2.5GbE는 312.5MB/s입니다.</strong> 이 글 8종 가운데 1GbE인 것은 ipTIME NAS2plus·시놀로지 DS223j·DS423이고, 나머지 5종(ipTIME NAS200plus·NAS400plus, DS225+·DS925+, QNAP TS-464)은 2.5GbE입니다. RAM은 1GB(DS223j)부터 4GB(DS225+는 최대 6GB, DS925+는 최대 32GB)까지이며, 4베이 4종은 M.2 NVMe 슬롯(DS423 제외)이나 PCIe 슬롯을 갖췄습니다.</li>
+      <li><strong>3년 총비용은 2TB 클라우드 구독이 42.8만~50.4만 원, NAS 2베이(하드 4TB×2 포함)는 93.7만~105.5만 원입니다.</strong> 이 글 8종은 모두 하드디스크가 빠져 있어 4TB NAS용 하드디스크(2027-01-02 G마켓 31만 원대)를 따로 사야 합니다. 2TB 저장 용도라면 3년 안에 본전이 나지 않고(약 6~7년), 4TB 이상이 필요해 5TB·6TB 구독(3년 104.4만~158.4만 원)과 비교하면 NAS가 3년 안에 더 저렴해집니다. 24시간 구동 월 전기세는 공개 소비전력 기준 1,773~5,414원(1구간)입니다.</li>
+    </ol>
+  </div>
+
+  <p>스마트폰 사진과 영상이 몇 년씩 쌓이면 클라우드 저장공간이 금방 차고, 가족이 함께 쓰는 파일·백업·홈캠 녹화까지 생각하면 구독료가 매달 나갑니다. 그래서 '내 집에 두는 저장장치'인 가정용 NAS(네트워크 결합 스토리지)를 찾게 됩니다. 그런데 NAS는 본체만 사면 끝이 아니라 하드디스크를 따로 사야 하고, 2베이·4베이와 RAID 구성에 따라 실제 쓸 수 있는 용량이 달라지며, 24시간 켜 두는 전기세와 클라우드 구독료를 비교해야 본전 시점이 보입니다. 이 글은 ① 2베이·4베이·RAID1·SHR·RAID5 실사용 용량 계산 ② 8종 CPU·RAM·네트워크 비교표 ③ 1GbE vs 2.5GbE ④ 24시간 구동 월 전기세 ⑤ 외장하드 vs NAS vs 클라우드 구독 3년 누적 비용과 본전 시점 ⑥ 가정용 NAS 고르는 기준 ⑦ 2027-01-02 G마켓 8종 ⑧ 사기 전에 확인할 여섯 줄 ⑨ 자주 묻는 질문 순서로 정리합니다. 가격은 2027-01-02 G마켓 검색 결과의 표시 판매가이고, 하드웨어 사양과 소비전력은 시놀로지·QNAP·ipTIME 제조사 공개 사양을 대조했습니다.</p>
+
+  <h2>1. 2베이·4베이·RAID 실사용 용량 계산</h2>
+  <p>NAS의 베이(bay)는 하드디스크를 꽂는 칸 수입니다. 2베이는 하드디스크 2개, 4베이는 4개까지 넣을 수 있고, 여러 개를 묶어 한 덩어리로 쓰는 방식을 <strong>RAID</strong>라고 합니다. 문제는 RAID가 데이터 보호를 위해 용량 일부를 쓰기 때문에, 꽂은 하드디스크의 합보다 <strong>실사용 용량이 줄어든다</strong>는 점입니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>구성</th><th>원시 용량</th><th>실사용 용량</th><th>디스크 고장 허용</th><th>메모</th></tr></thead>
+    <tbody>
+      <tr><td>2베이 4TB×2 · RAID1</td><td>8TB</td><td>4TB (약 3.6TiB)</td><td>1개</td><td>같은 내용을 두 디스크에 복제(미러링)</td></tr>
+      <tr><td>2베이 8TB×2 · RAID1</td><td>16TB</td><td>8TB (약 7.3TiB)</td><td>1개</td><td>2베이로 갈 수 있는 가장 큰 실사용 용량</td></tr>
+      <tr><td>2베이 4TB+8TB · RAID1</td><td>12TB</td><td>4TB (약 3.6TiB)</td><td>1개</td><td>작은 디스크에 맞춰져 큰 디스크 용량이 남음</td></tr>
+      <tr><td>4베이 4TB×4 · RAID5</td><td>16TB</td><td>12TB (약 10.9TiB)</td><td>1개</td><td>1개 용량이 패리티로 쓰임</td></tr>
+      <tr><td>4베이 4TB×4 · SHR</td><td>16TB</td><td>12TB (약 10.9TiB)</td><td>1개</td><td>시놀로지 전용. 같은 용량이면 RAID5와 동일</td></tr>
+      <tr><td>4베이 4TB×4 · RAID10</td><td>16TB</td><td>8TB (약 7.3TiB)</td><td>2개</td><td>속도에 유리하지만 용량은 절반</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">4TB 하드디스크 1개의 실제 표시 용량은 4,000,000,000,000바이트 ÷ 1,099,511,627,776 ≈ 3.638TiB입니다. 위 실사용 용량은 파일시스템·시스템 영역을 빼기 전의 계산값이라 실제 사용 가능 용량은 이보다 조금 적습니다. RAID1·RAID5는 디스크 1개가 고장 나도 데이터를 잃지 않게 해 주지만 <strong>백업은 아닙니다</strong>(실수로 지운 파일이나 랜섬웨어 감염은 함께 반영됨). 시놀로지 SHR은 크기가 다른 디스크를 섞어 쓸 수 있는 전용 방식이고, RAID5·RAID6는 4베이 이상(ipTIME NAS400plus·QNAP TS-464·시놀로지 DS923·DS925+ 등)에서 지원됩니다. ipTIME NAS2plus·NAS200plus는 RAID 0·1·JBOD, NAS400plus는 RAID 0·1·5·6·10·JBOD를 지원합니다(제조사 공개 사양).</p>
+
+  <div class="partner">
+    <strong>대표 상품 — Synology DS225+ NAS 2베이 (하드미포함) — 498,000원</strong>
+    <p class="note">상품명에 'Synology DS225+', 'NAS 2베이', '당일출고', '초기설정원격지원'이 표기돼 있습니다. 판매자 시놀로지공식스토어, 무료배송, G마켓 검색 표시 만족도 94%·상품평 7건·구매 42건입니다. 시놀로지 공개 사양 기준 2베이, Intel Celeron J4125 4코어(2.0/2.7GHz), 2GB DDR4(최대 6GB, 슬롯 1), 1GbE 1개+2.5GbE 1개, USB 3.2 Gen 1 2개, 16.98W(액세스)·6.08W(HDD 대기), 소음 19.6dB(A), 165×108×232.2mm·1.3kg, 최대 원시 48TB, SHR·RAID 0·1·JBOD, 순차 읽기/쓰기 282/217MB/s(제조사 내부 테스트)입니다. 하드디스크는 포함되지 않습니다. 2베이 가운데 2.5GbE를 기본으로 갖춘 모델입니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/OLkVsk" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <h2>2. CPU·RAM·네트워크 포트 — 8종 하드웨어 비교표</h2>
+  <p>NAS의 체감 속도는 CPU·RAM·네트워크 포트 세 가지가 좌우합니다. 사진 백업·파일 공유 중심이면 저전력 ARM 4코어(Realtek RTD1619B)와 1GbE만으로도 충분하고, 도커·가상머신·홈캠 녹화·4K 영상 스트리밍까지 쓰려면 인텔 셀러론급 CPU·4GB 이상 RAM·2.5GbE가 있는 모델이 낫습니다. 아래 표는 이 글 8종의 제조사 공개 사양입니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>번호·모델</th><th>베이</th><th>CPU</th><th>RAM</th><th>LAN 포트</th><th>확장·기타</th><th>소비전력(공개)</th></tr></thead>
+    <tbody>
+      <tr><td>1 ipTIME NAS2plus</td><td>2</td><td>Marvell 88F6820 듀얼코어 1.6GHz</td><td>DDR3 2GB</td><td>1GbE×2</td><td>USB 3.0×2</td><td>최대 21.6W</td></tr>
+      <tr><td>2 Synology DS223j</td><td>2</td><td>Realtek RTD1619B 4코어 1.7GHz</td><td>1GB DDR4(확장 불가)</td><td>1GbE×1</td><td>USB 3.2 Gen 1×2</td><td>16.31W(액세스)·4W(HDD 대기)</td></tr>
+      <tr><td>3 ipTIME NAS200plus</td><td>2</td><td>Intel Celeron N5100 4코어(최대 2.8GHz)</td><td>DDR4 4GB</td><td>2.5GbE×2</td><td>USB 3.0×2·mini HDMI</td><td>최대 21.3W</td></tr>
+      <tr><td>4 Synology DS225+</td><td>2</td><td>Intel Celeron J4125 4코어(2.0/2.7GHz)</td><td>2GB DDR4(최대 6GB)</td><td>1GbE×1+2.5GbE×1</td><td>USB 3.2 Gen 1×2</td><td>16.98W(액세스)·6.08W(HDD 대기)</td></tr>
+      <tr><td>5 ipTIME NAS400plus</td><td>4</td><td>Intel N5105 4코어 2.0GHz</td><td>DDR4 4GB</td><td>2.5GbE×2</td><td>USB 3.0×2·mini HDMI·M.2 NVMe×2</td><td>최대 49.8W</td></tr>
+      <tr><td>6 Synology DS423</td><td>4</td><td>Realtek RTD1619B 4코어 1.7GHz</td><td>2GB DDR4</td><td>1GbE×2</td><td>USB 3.2 Gen 1×2·핫스왑</td><td>32.41W(액세스)·4.97W(HDD 대기)</td></tr>
+      <tr><td>7 QNAP TS-464-4G</td><td>4</td><td>Intel Celeron N5095 4코어/4스레드(최대 2.9GHz)</td><td>4GB DDR4(최대 16GB·슬롯 2)</td><td>2.5GbE×2</td><td>M.2×2·PCIe Gen3×2×1·HDMI 2.1·USB 3.2 Gen 2×2</td><td>40.536W(작동)·21.618W(디스크 대기)</td></tr>
+      <tr><td>8 Synology DS925+</td><td>4</td><td>AMD Ryzen V1500B 4코어 8스레드 2.2GHz</td><td>4GB DDR4 ECC(최대 32GB·슬롯 2)</td><td>2.5GbE×2</td><td>M.2 2280 NVMe×2·확장 포트 USB-C(DX525)</td><td>37.91W(액세스)·12.33W(HDD 대기)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">CPU·RAM·포트·소비전력은 시놀로지·QNAP·ipTIME 공식 제품 페이지(2027-01-02 확인)를 옮긴 값입니다. ipTIME 3종의 소비전력은 제조사가 밝힌 '최대 소비전력'(NAS2plus 21.6W·NAS200plus 21.3W·NAS400plus 49.8W), 시놀로지 4종은 '액세스 시/HDD 대기 시', QNAP은 '작동 모드 일반/디스크 대기' 기준입니다. 8종 모두 하드디스크는 포함되지 않습니다.</p>
+
+  <h2>3. 1GbE vs 2.5GbE — 집 인터넷 회선보다 '공유기·스위치·PC'가 먼저다</h2>
+  <p>네트워크 속도는 NAS의 랜 포트와 집에 있는 공유기·스위치·PC 랜카드 중 <strong>가장 느린 쪽</strong>에서 결정됩니다. 1GbE 포트는 이론 최대 1,000Mbps(125MB/s), 2.5GbE 포트는 2,500Mbps(312.5MB/s)입니다. 5GB짜리 파일 하나를 옮긴다고 하면 1GbE는 이론 약 41초, 2.5GbE는 약 16초입니다.</p>
+  <ul>
+    <li><strong>1GbE 모델(1·2·6번)</strong> — ipTIME NAS2plus, 시놀로지 DS223j·DS423. 사진 백업, 문서 공유, 1080p 영상 감상에는 충분합니다. 집 인터넷이 1Gbps 이하라면 외부 접속 속도도 여기서 묶입니다.</li>
+    <li><strong>2.5GbE 모델(3·4·5·7·8번)</strong> — ipTIME NAS200plus·NAS400plus, 시놀로지 DS225+·DS925+, QNAP TS-464. 2.5Gbps 공유기나 스위치가 있어야 효과가 나고, 하드디스크 자체 속도(대략 150~250MB/s)가 병목이 될 수 있어 SSD 캐시(M.2)나 RAID5 구성이 함께 있을 때 빛을 봅니다.</li>
+    <li><strong>링크 어그리게이션</strong> — ipTIME NAS200plus·NAS400plus, NAS2plus는 2.5GbE·1GbE 듀얼 포트로 링크 어그리게이션(두 포트를 묶어 대역폭 확장)을 지원합니다. 다만 공유기도 이 기능을 지원해야 합니다.</li>
+  </ul>
+  <p>같은 NAS라도 2.5GbE가 있으면 나중에 회선을 2.5Gbps로 바꿀 때 다시 사지 않아도 됩니다. 처음 사는 집이면 랜 포트가 1GbE인지 2.5GbE인지가 가격 차이를 만들므로, 공유기 모델명의 '2.5G' 표기를 먼저 확인하세요.</p>
+
+  <h2>4. 24시간 대기·구동 월 전기세 — 16~50W면 한 달 1,700~5,400원</h2>
+  <p>NAS는 24시간 켜 두는 장비라 전기세가 고정비처럼 나갑니다. 아래 표는 제조사 공개 소비전력에 <strong>24시간 × 30일(720시간)</strong>을 곱해 2026년 4분기 주택용 저압 요금(세금 포함) 1구간 151.0원·2구간 257.6원·3구간 362.1원/kWh로 계산한 값입니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>모델</th><th>공개 소비전력</th><th>월 전력량</th><th>월 요금(1~3구간)</th><th>3년 요금(1~3구간)</th></tr></thead>
+    <tbody>
+      <tr><td>1 ipTIME NAS2plus</td><td>최대 21.6W</td><td>15.55kWh</td><td>2,348~5,631원</td><td>84,541~202,730원</td></tr>
+      <tr><td>2 Synology DS223j</td><td>16.31W(액세스)</td><td>11.74kWh</td><td>1,773~4,252원</td><td>63,828~153,072원</td></tr>
+      <tr><td>3 ipTIME NAS200plus</td><td>최대 21.3W</td><td>15.34kWh</td><td>2,316~5,553원</td><td>83,376~199,908원</td></tr>
+      <tr><td>4 Synology DS225+</td><td>16.98W(액세스)</td><td>12.23kWh</td><td>1,846~4,427원</td><td>66,456~159,372원</td></tr>
+      <tr><td>5 ipTIME NAS400plus</td><td>최대 49.8W</td><td>35.86kWh</td><td>5,414~12,985원</td><td>194,904~467,460원</td></tr>
+      <tr><td>6 Synology DS423</td><td>32.41W(액세스)</td><td>23.34kWh</td><td>3,524~8,448원</td><td>126,864~304,128원</td></tr>
+      <tr><td>7 QNAP TS-464-4G</td><td>40.536W(작동)</td><td>29.19kWh</td><td>4,407~10,567원</td><td>158,652~380,412원</td></tr>
+      <tr><td>8 Synology DS925+</td><td>37.91W(액세스)</td><td>27.30kWh</td><td>4,122~9,882원</td><td>148,392~355,752원</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">2026년 4분기 주택용 저압 요금(세금 포함) 1구간 151.0원·2구간 257.6원·3구간 362.1원/kWh를 곱해 계산한 참고값입니다. 표의 소비전력은 ipTIME은 '최대', 시놀로지·QNAP은 '액세스(작동) 시' 값이라 실제 하루 평균은 이보다 낮습니다. 예를 들어 DS223j는 하드디스크가 대기 상태일 때 4W, DS225+는 6.08W, DS423은 4.97W로 제조사가 밝히고 있어, 'HDD 절전 모드'를 켜 두면 전기세가 크게 줄어듭니다. 반대로 하드디스크를 4개 꽂는 4베이 모델은 디스크 발열·모터 때문에 표보다 더 쓸 수 있습니다.</p>
+  <p>해석하면 이렇습니다. <strong>2베이(16~22W)는 한 달 1,773~5,631원</strong>, <strong>4베이(32~50W)는 한 달 3,524~12,985원</strong>입니다. HDD 절전 모드를 켜면 2베이 기준 월 700~1,400원대까지 내려가는 경우도 있으니, NAS 관리 화면에서 'HDD 전원 절약(절전) 모드' 설정을 확인하는 것이 전기세를 줄이는 첫 단계입니다(ipTIME은 NAS2plus·NAS200plus·NAS400plus 모두 지원).</p>
+
+  <h2>5. 외장하드 vs NAS vs 클라우드 구독 — 3년 누적 비용과 본전 시점</h2>
+  <p>여기서 가장 많이 헷갈리는 것이 '구독료 대신 NAS를 사면 얼마나 이득인가'입니다. 결론부터 말하면 <strong>2TB만 필요하면 3년 안에 본전이 나지 않고</strong>, <strong>4TB 이상이 필요해지면 NAS가 3년 안에 더 저렴해집니다</strong>. 아래 표는 2027-01-02 G마켓 가격과 각사 공식 요금으로 계산한 3년 누적 비용입니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>방식</th><th>용량</th><th>초기 비용</th><th>3년 구독료·전기료</th><th>3년 총비용</th></tr></thead>
+    <tbody>
+      <tr><td>외장하드 4TB 1대 (도시바 CANVIO BASICS 3)</td><td>4TB</td><td>242,100원</td><td>0원</td><td>242,100원</td></tr>
+      <tr><td>NAS 2베이 4TB×2 RAID1 (ipTIME NAS2plus)</td><td>4TB(약 3.6TiB)</td><td>852,050원</td><td>84,541~202,730원</td><td>936,591~1,054,780원</td></tr>
+      <tr><td>NAS 4베이 4TB×4 RAID5 (ipTIME NAS400plus)</td><td>12TB(약 10.9TiB)</td><td>1,789,340원</td><td>194,913~467,404원</td><td>1,984,253~2,256,744원</td></tr>
+      <tr><td>iCloud+ 2TB (월 14,000원)</td><td>2TB</td><td>0원</td><td>504,000원</td><td>504,000원</td></tr>
+      <tr><td>Google AI Plus 2TB (월 11,900원)</td><td>2TB</td><td>0원</td><td>428,400원(연 결제 357,000원)</td><td>428,400원</td></tr>
+      <tr><td>Google AI Pro 5TB (월 29,000원)</td><td>5TB</td><td>0원</td><td>1,044,000원</td><td>1,044,000원</td></tr>
+      <tr><td>iCloud+ 6TB (월 44,000원)</td><td>6TB</td><td>0원</td><td>1,584,000원</td><td>1,584,000원</td></tr>
+      <tr><td>iCloud+ 12TB (월 88,000원)</td><td>12TB</td><td>0원</td><td>3,168,000원</td><td>3,168,000원</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">NAS 초기 비용은 2027-01-02 G마켓 표시 판매가 기준으로 ipTIME NAS2plus 231,730원 + Seagate IronWolf 4TB ST4000VN006 310,160원×2(620,320원) = 852,050원, ipTIME NAS400plus 548,700원 + 같은 하드디스크 4개(1,240,640원) = 1,789,340원입니다. NAS 전기료는 위 4번 표의 3년 요금(1~3구간)을 썼습니다. 클라우드 요금은 Apple iCloud+ 대한민국 공식 요금표(2026-12-15 게시: 2TB 14,000원·6TB 44,000원·12TB 88,000원)와 Google One 공식 요금 안내(Google AI Plus 2TB 월 11,900원·Google AI Pro 5TB 월 29,000원, 2027-01-02 확인) 기준입니다. 외장하드는 도시바 CANVIO BASICS 3 4TB 242,100원(피엘피스토어)을 뺐고, WD My Passport 4TB·씨게이트 One Touch 4TB는 269,000원이었습니다. 모든 금액은 요금 인상·할인 변동을 반영하지 않은 현재가 기준입니다.</p>
+  <p>이제 <strong>본전 시점</strong>을 계산합니다. NAS는 초기 장비·하드디스크 비용이 크지만 그 뒤에는 전기료만 나가고, 클라우드는 초기 비용이 없지만 매달 구독료가 나갑니다. '초기 비용 ÷ (연 구독료 - 연 NAS 전기료)'로 회수 기간을 구했습니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>비교</th><th>회수해야 할 차액</th><th>연 절감액(구독료 - NAS 전기료)</th><th>본전 시점</th></tr></thead>
+    <tbody>
+      <tr><td>NAS 2베이 vs iCloud+ 2TB</td><td>852,050원</td><td>168,000 - 28,180 = 139,820원</td><td>약 6.1년</td></tr>
+      <tr><td>NAS 2베이 vs Google AI Plus 2TB</td><td>852,050원</td><td>142,800 - 28,180 = 114,620원</td><td>약 7.4년</td></tr>
+      <tr><td>NAS 2베이 vs Google AI Pro 5TB</td><td>852,050원</td><td>348,000 - 28,180 = 319,820원</td><td>약 2.7년</td></tr>
+      <tr><td>NAS 2베이 vs iCloud+ 6TB</td><td>852,050원</td><td>528,000 - 28,180 = 499,820원</td><td>약 1.7년</td></tr>
+      <tr><td>NAS 4베이 12TB vs iCloud+ 12TB</td><td>1,789,340원</td><td>1,056,000 - 64,971 = 991,029원</td><td>약 1.8년</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">NAS 전기료는 1구간(151.0원/kWh) 기준 연간 값(2베이 NAS2plus 28,180원, 4베이 NAS400plus 64,971원)입니다. 3구간이면 절감액이 조금 줄어 본전이 조금 늦어지고, HDD 절전 모드를 쓰면 조금 빨라집니다. 하드디스크 수명(보증 3~5년)·교체 비용, 전기요금 인상, 클라우드 가격 변동은 반영하지 않았습니다.</p>
+  <p><strong>정리</strong> — ① 2TB 정도만 쓴다면 iCloud+ 2TB(3년 50.4만 원)나 Google AI Plus 2TB(3년 42.8만 원)가 여전히 저렴하고, NAS 2베이(3년 93.7만~105.5만 원)는 본전까지 약 6~7년이 걸립니다. ② 4TB 이상(5TB·6TB 구독)이 필요하거나, 휴대폰 백업·홈캠 녹화·가족 공유·원격 접속을 함께 쓴다면 NAS 2베이(4TB)가 3년 기준으로 더 저렴하고 본전도 1.7~2.7년으로 짧아집니다. ③ 외장하드 4TB(24.2만 원)는 가장 싸지만, 단일 하드디스크라 고장 나면 데이터를 잃고 원격 접속·자동 백업·여러 기기 동시 접속이 되지 않습니다. 외장하드는 'NAS나 클라우드의 백업용'으로 한 대 더 두는 쪽이 안전합니다.</p>
+
+  <h2>6. 가정용 NAS 고르는 기준 — 2베이냐 4베이냐, 무엇을 먼저 볼까</h2>
+  <ul>
+    <li><strong>베이 수</strong> — 휴대폰 사진·문서 백업이 주 용도면 <strong>2베이(RAID1)</strong>로 충분합니다. 미디어 서버·홈캠 여러 대 녹화·4K 영상처럼 용량이 계속 늘면 <strong>4베이(RAID5)</strong>가 유리합니다. 2베이는 용량을 늘리려면 디스크를 더 큰 것으로 바꿔야 하지만, 4베이는 빈 베이에 디스크를 추가해 용량을 확장할 수 있습니다.</li>
+    <li><strong>CPU</strong> — ARM 4코어(Realtek RTD1619B: DS223j·DS423)는 저전력·저가지만 도커·가상머신에는 한계가 있습니다. 인텔 셀러론(N5100·N5105·N5095·J4125)과 AMD Ryzen V1500B(DS925+)는 컨테이너·가상머신·트랜스코딩까지 커버합니다.</li>
+    <li><strong>RAM</strong> — 1GB(DS223j)는 파일 공유·백업 전용, 2GB(NAS2plus·DS225+·DS423)는 기본적인 앱·사진 관리, 4GB 이상(NAS200plus·NAS400plus·TS-464·DS925+)은 여러 앱·도커 동시 실행에 맞습니다. DS225+는 최대 6GB, TS-464는 최대 16GB, DS925+는 최대 32GB까지 늘릴 수 있습니다.</li>
+    <li><strong>네트워크·확장</strong> — 2.5GbE(3·4·5·7·8번), M.2 NVMe 슬롯(NAS400plus·TS-464·DS925+), PCIe 슬롯(TS-464)을 봅니다. DS423은 4베이지만 1GbE라 대용량 전송 속도를 원하면 2.5GbE 모델이 낫습니다.</li>
+    <li><strong>소음·설치 위치</strong> — 제조사 공개 소음은 18.2dB(A)(DS223j)~20.6dB(A)(DS423)이고, 4베이 QNAP TS-464는 팬 1개(120mm) 구조입니다. 거실에 두려면 2베이·저소음 모델이 낫고, 4베이는 팬 소리·발열이 있어 수납장·통풍이 되는 곳에 둡니다.</li>
+    <li><strong>백업은 따로</strong> — RAID는 디스크 고장을 견디는 장치이지 백업이 아닙니다. 중요한 자료는 외장하드나 다른 클라우드에 한 벌 더 두세요(시놀로지 Hyper Backup, ipTIME CloudBackup 등).</li>
+  </ul>
+
+  <h2>7. 2027-01-02 확인한 가정용 NAS 8종</h2>
+  <p class="note">가격은 2027-01-02 G마켓 기준이며 변동될 수 있습니다. 아래 8종 모두 G마켓 제휴 링크(애드픽)이고, 가격은 G마켓 검색 결과의 표시 판매가입니다. 최저가는 1번 231,730원, 최고가는 8번 1,146,320원이고, 10만 원 이상은 8종 전부입니다. 8종 모두 하드디스크가 포함되지 않은 '하드미포함' 상품입니다.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>번호·제품</th><th>표기(상품명)</th><th>판매가(원가·할인)</th><th>상품평·구매</th><th>판매자·배송</th></tr></thead>
+    <tbody>
+      <tr><td>1 EFM ipTIME NAS2plus (하드미포함) 2Bay SATA NAS Server YS</td><td>ipTIME·NAS2plus·2베이·듀얼코어·2GB·하드미포함</td><td>231,730원 (249,000원·6%)</td><td>1·3</td><td>(주)윤성정보통신 · 무료배송</td></tr>
+      <tr><td>2 Synology DS223j NAS 2베이+당일발송+정품+공식스토어+</td><td>Synology·DS223j·2베이·정품·공식스토어</td><td>281,000원</td><td>9·69</td><td>시놀로지공식스토어 · 무료배송</td></tr>
+      <tr><td>3 ipTIME NAS200plus (2베이) 나스 하드미포함</td><td>ipTIME·NAS200plus·2베이·하드미포함</td><td>399,900원 (430,000원·7%)</td><td>표시 없음</td><td>TOP컴 · 무료배송</td></tr>
+      <tr><td>4 Synology DS225+ NAS 2베이 +초기설정원격지원+</td><td>Synology·DS225+·NAS 2베이·초기설정원격지원</td><td>498,000원</td><td>7·42</td><td>시놀로지공식스토어 · 무료배송</td></tr>
+      <tr><td>5 ipTIME NAS400plus 4베이 NAS 서버 네트워크 스토리지 (하드미포함) YS</td><td>ipTIME·NAS400plus·4베이·하드미포함</td><td>548,700원 (590,000원·7%)</td><td>표시 없음</td><td>(주)윤성정보통신 · 무료배송</td></tr>
+      <tr><td>6 Synology DS423 NAS 4베이+당일발송+정품+공식스토어+</td><td>Synology·DS423·4베이·정품·공식스토어</td><td>581,000원</td><td>1·3</td><td>시놀로지공식스토어 · 무료배송</td></tr>
+      <tr><td>7 (사은품증정)큐냅 QNAP TS-464-4G-KR NAS 4Bay 스토리지 하드미포함 DIT</td><td>QNAP·TS-464-4G-KR·4Bay·하드미포함·사은품</td><td>827,700원 (890,000원·7%)</td><td>1·3</td><td>DIT공식판매점 · 무료배송</td></tr>
+      <tr><td>8 DS925+ 시놀로지 DiskStation 소규모 사무실부터 대기업까지 모두를 위한 유연한 저장소 NAS 스토리지</td><td>Synology·DS925+·DiskStation·4베이</td><td>1,146,320원 (1,246,000원·8%)</td><td>표시 없음·2</td><td>주변기기전문점 · 무료배송</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">가격은 2027-01-02 G마켓 기준이며 변동될 수 있습니다. '표기(상품명)'는 G마켓 검색 결과 상품명에 적힌 문구만 옮긴 것이고, 상품명에 없는 베이·CPU·RAM·포트·소비전력은 본문 2·4번 표의 제조사 공개 사양에서 따로 적었습니다. 상품평·구매 수는 G마켓 검색 결과에 표시된 값이고 시간이 지나면 달라질 수 있습니다. 같은 모델도 판매처에 따라 가격이 다르며, 예를 들어 DS925+는 시놀로지공식스토어 1,246,000원·주변기기전문점 1,146,320원으로 표시됐습니다.</p>
+
+  <div class="partner">
+    <strong>EFM ipTIME NAS2plus (하드미포함) 2Bay SATA NAS Server YS — 231,730원</strong>
+    <p class="note">상품명에 'EFM', 'ipTIME', 'NAS2plus', '하드미포함', '2Bay', 'SATA NAS Server'가 표기돼 있습니다. 원가 249,000원에 할인률 6%가 표시돼 있습니다. 판매자 (주)윤성정보통신, 무료배송, G마켓 검색 표시 만족도 100%·상품평 1건·구매 3건입니다. ipTIME 공개 사양 기준 2베이(3.5인치·2.5인치 SATA), Marvell 88F6820 듀얼코어 1.6GHz, DDR3 2GB, 1GbE 2포트(링크 어그리게이션), USB 3.0 2포트, RAID 0·1·JBOD, 최대 소비전력 21.6W, 127×127×229.7mm·1,548g, 2025년 9월 출시, KC MSIP-REM-EFM-IPTIMENAS2DUAL입니다. 이 글 8종 가운데 판매가가 가장 낮습니다. 하드디스크는 포함되지 않습니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/9k6Ycw" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>Synology DS223j NAS 2베이+당일발송+정품+공식스토어+ — 281,000원</strong>
+    <p class="note">상품명에 'Synology', 'DS223j', 'NAS 2베이', '당일발송', '정품', '공식스토어'가 표기돼 있습니다. 판매자 시놀로지공식스토어, 무료배송, G마켓 검색 표시 만족도 90%·상품평 9건·구매 69건입니다. 시놀로지 공개 사양 기준 2베이, Realtek RTD1619B 4코어 1.7GHz, 1GB DDR4(확장 불가), 1GbE 1포트, USB 3.2 Gen 1 2포트, 16.31W(액세스)·4W(HDD 대기), 소음 18.2dB(A), 165×100×225.5mm·0.88kg, 60W 어댑터, 최대 단일 볼륨 108TB, SHR·Basic·JBOD·RAID 0·1, 보증 2년입니다. 이 글 8종 가운데 소음이 가장 낮고 소비전력도 가장 적습니다. 하드디스크는 포함되지 않습니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/fkUYEj" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>ipTIME NAS200plus (2베이) 나스 하드미포함 — 399,900원</strong>
+    <p class="note">상품명에 'ipTIME', 'NAS200plus', '2베이', '나스', '하드미포함'이 표기돼 있습니다. 원가 430,000원에 할인률 7%가 표시돼 있습니다. 판매자 TOP컴, 무료배송, G마켓 검색 결과에 상품평·만족도 표시가 없습니다. ipTIME 공개 사양 기준 2베이(3.5인치·2.5인치 SATA3), Intel Celeron N5100 쿼드코어(최대 2.8GHz), DDR4 4GB, 2.5GbE 2포트(링크 어그리게이션), USB 3.0 2포트, mini HDMI, RAID 0·1·JBOD, BTRFS 스냅샷, 최대 소비전력 21.3W, 127×127×229.7mm·1,548g입니다. 하드디스크 미탑재 모델입니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/QifQzD" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>ipTIME NAS400plus 4베이 NAS 서버 네트워크 스토리지 (하드미포함) YS — 548,700원</strong>
+    <p class="note">상품명에 'ipTIME', 'NAS400plus', '4베이', 'NAS 서버', '네트워크 스토리지', '하드미포함'이 표기돼 있습니다. 원가 590,000원에 할인률 7%가 표시돼 있습니다. 판매자 (주)윤성정보통신, 무료배송, G마켓 검색 결과에 상품평·만족도 표시가 없습니다. ipTIME 공개 사양 기준 4베이(3.5인치·2.5인치 SATA3, CMR), Intel N5105 쿼드코어 2.0GHz, DDR4 4GB, 2.5GbE 2포트, USB 3.0 2포트, mini HDMI, NVMe 2280 M.2 슬롯 2개, RAID 0·1·5·6·10·JBOD, 최대 소비전력 49.8W, 167×253×155mm·2,708g, 12V 10A 어댑터입니다. 이 글 8종 가운데 4베이 2.5GbE 모델 중 판매가가 가장 낮습니다. 하드디스크는 포함되지 않습니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/aFY9o5" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>Synology DS423 NAS 4베이+당일발송+정품+공식스토어+ — 581,000원</strong>
+    <p class="note">상품명에 'Synology', 'DS423', 'NAS 4베이', '당일발송', '정품', '공식스토어'가 표기돼 있습니다. 판매자 시놀로지공식스토어, 무료배송, G마켓 검색 표시 만족도 100%·상품평 1건·구매 3건입니다. 시놀로지 공개 사양 기준 4베이(핫스왑 지원), Realtek RTD1619B 4코어 1.7GHz, 2GB DDR4, 1GbE 2포트, USB 3.2 Gen 1 2포트, 32.41W(액세스)·4.97W(HDD 대기), 소음 20.6dB(A), 184×168×230mm·2.21kg, 90W 어댑터, RAID 0·1·5·6·10·SHR, 보증 2년입니다. 4베이지만 랜 포트가 1GbE 2개입니다. 하드디스크는 포함되지 않습니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/oRfYOO" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>(사은품증정)큐냅 QNAP TS-464-4G-KR NAS 4Bay 스토리지 하드미포함 DIT — 827,700원</strong>
+    <p class="note">상품명에 '사은품증정', '큐냅', 'QNAP', 'TS-464-4G-KR', 'NAS 4Bay', '하드미포함', 'DIT'가 표기돼 있습니다. 원가 890,000원에 할인률 7%가 표시돼 있습니다. 판매자 DIT공식판매점, 무료배송, G마켓 검색 표시 만족도 100%·상품평 1건·구매 3건입니다. QNAP 공개 사양 기준 4베이(3.5인치 SATA 6Gb/s), Intel Celeron N5095 4코어/4스레드(최대 2.9GHz), 4GB SODIMM DDR4(최대 16GB, 슬롯 2), 2.5GbE 2포트, USB 3.2 Gen 2 2포트·USB 2.0 2포트, HDMI 2.1, M.2 2280 PCIe Gen3×1 슬롯 2개, PCIe Gen3×2 슬롯 1개, 작동 모드 일반 40.536W·디스크 대기 21.618W, 165×170×226.5mm·2.26kg, 90W 어댑터, 팬 120mm 1개, AES-NI 암호화 가속·4K 하드웨어 트랜스코딩입니다. 하드디스크는 포함되지 않습니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/9QGBiy" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <div class="partner">
+    <strong>DS925+ 시놀로지 DiskStation 소규모 사무실부터 대기업까지 모두를 위한 유연한 저장소 NAS 스토리지 — 1,146,320원</strong>
+    <p class="note">상품명에 'DS925+', '시놀로지', 'DiskStation', 'NAS 스토리지'가 표기돼 있습니다. 원가 1,246,000원에 할인률 8%가 표시돼 있습니다. 판매자 주변기기전문점, 무료배송, G마켓 검색 결과 구매 2건이고 상품평·만족도 표시가 없습니다. 시놀로지 공개 사양 기준 4베이+2×M.2 2280 NVMe, AMD Ryzen V1500B 4코어 8스레드 2.2GHz, 4GB DDR4 ECC SODIMM(최대 32GB, 슬롯 2), 2.5GbE 2포트, USB 3.2 Gen 1 2포트, 확장 포트 USB-C(DX525), 37.91W(액세스)·12.33W(HDD 대기), 소음 20.5dB(A), 166×199×223mm·2.26kg, 100W 어댑터, 최대 원시 저장소 96TB(확장 시 216TB), 순차 읽기/쓰기 522/565MB/s(제조사 내부 테스트)입니다. 이 글 8종 가운데 판매가가 가장 높습니다. 하드디스크는 포함되지 않습니다. G마켓 제휴 링크(애드픽)입니다.</p>
+    <p><a href="https://bitl.bz/EyM5nk" rel="sponsored nofollow" target="_blank">가격 확인하러 가기 →</a></p>
+  </div>
+
+  <h2>8. 사기 전에 확인할 여섯 줄</h2>
+  <ul>
+    <li><strong>하드는 별도</strong> — 이 글 8종 모두 하드미포함입니다. 4TB NAS용 하드디스크(Seagate IronWolf 4TB ST4000VN006)는 2027-01-02 G마켓 310,160원(DIT공식판매점·8% 할인), 씨게이트공식스토어 339,000원이었습니다. NAS에는 일반 데스크탑용 하드디스크보다 NAS용(CMR 기록방식)을 권장합니다.</li>
+    <li><strong>실사용 용량은 원시 용량보다 적다</strong> — 2베이 RAID1은 절반(4TB×2→4TB), 4베이 RAID5·SHR은 4분의 3(4TB×4→12TB), RAID10은 절반입니다. 4TB 하드디스크는 탐색기에서 약 3.6TiB로 보입니다.</li>
+    <li><strong>랜 포트가 1GbE인지 2.5GbE인지</strong> — 1GbE(1·2·6번)는 이론 125MB/s, 2.5GbE(3·4·5·7·8번)는 312.5MB/s입니다. 공유기·스위치·PC가 2.5Gbps를 지원해야 효과가 납니다.</li>
+    <li><strong>CPU·RAM·확장</strong> — 백업·공유만이면 ARM 4코어·2GB면 충분, 도커·가상머신·홈캠 녹화까지 쓰려면 인텔 셀러론급·4GB 이상·M.2 NVMe 슬롯(5·7·8번)이 있는 모델을 고릅니다.</li>
+    <li><strong>전기세와 소음</strong> — 24시간 구동 월 전기세는 2베이 1,773~5,631원, 4베이 3,524~12,985원(1구간 기준)입니다. HDD 절전 모드·전원 예약 기능이 있는지 확인하고, 침실 가까이 둘 거면 소음 18.2~20.6dB(A) 수치와 팬 개수를 봅니다.</li>
+    <li><strong>RAID는 백업이 아니다</strong> — 디스크 고장에는 견디지만 실수로 지운 파일·랜섬웨어는 함께 반영됩니다. 외장하드(4TB 242,100원~)나 클라우드에 한 벌 더 백업하고, NAS는 스냅샷(BTRFS·SHR)을 지원하는지 봅니다.</li>
+  </ul>
+  <p class="note">가격은 2027-01-02 G마켓 기준이며 변동될 수 있습니다. 이 글은 공개 자료와 판매처 안내를 정리한 것이며 자체 사용 후기가 아닙니다. 함께 보면 좋은 글: 저장장치 속도 <a href="2026-12-22-external-ssd-speed-guide.html">외장 SSD 속도 비교 — USB 3.2 Gen2(10Gbps)·Gen2x2(20Gbps)·썬더볼트 실측 전송 시간과 용량 선택</a>, SSD 용량 <a href="2026-12-17-ssd-capacity-500gb-1tb-2tb.html">SSD 용량 선택 — 500GB·1TB·2TB, GB당 단가 187원~630원과 TBW로 고르기</a>, 집 네트워크 <a href="2026-12-19-wifi-router-speed-guide.html">와이파이 공유기 속도·커버리지 비교 — 회선별 병목, 평수별 단일 vs 메시, 속도 저하 점검</a>, 보조배터리 <a href="2026-12-15-power-bank-charge-count.html">보조배터리 충전 횟수 — 5,000mAh 1회, 10,000mAh 2회, 30,000mAh 6회</a>, 충전기 <a href="2026-12-17-usb-c-charger-wattage.html">USB-C 충전기 몇 W 사야 하나 — 폰 25W·노트북 65W, 하나로 충전할 때 합산</a>, 홈캠 저장 <a href="2026-12-29-webcam-resolution-fps-guide.html">웹캠 해상도·프레임·화각 선택 기준 — 720p·1080p·4K와 30·60fps, 화각(°FOV)·자동초점·마이크, USB 2.0·3.0 대역폭 계산, 2026-12-29 8종</a>도 견줘 보세요.</p>
+
+  <h2>9. 자주 묻는 질문</h2>
+  <h3>2베이와 4베이 중 가정용은 무엇이 맞나요?</h3>
+  <p>휴대폰 사진·문서 백업과 가족 파일 공유가 주 용도라면 2베이(RAID1)로 충분합니다. 실사용 용량이 4TB(4TB×2) 또는 8TB(8TB×2)이고, 2베이 모델이 3만 원대 후반~50만 원대로 4베이보다 저렴하며 소음·소비전력도 낮습니다. 4K 영상·홈캠 여러 대 녹화·미디어 서버처럼 용량이 계속 늘면 4베이(RAID5·SHR)로 가고, 빈 베이에 디스크를 추가해 용량을 늘릴 수 있습니다.</p>
+  <h3>3년 쓰면 클라우드 구독과 NAS 중 무엇이 싸나요?</h3>
+  <p>2TB만 필요하면 iCloud+ 2TB(3년 504,000원)나 Google AI Plus 2TB(3년 428,400원)가 NAS 2베이(하드 4TB×2 포함 3년 936,591~1,054,780원)보다 저렴하고, 본전까지 약 6~7년이 걸립니다. 5TB·6TB 구독(3년 1,044,000~1,584,000원)과 비교하면 NAS 2베이(4TB)가 3년 안에 더 저렴하고, 본전은 1.7~2.7년으로 짧아집니다.</p>
+  <h3>NAS를 24시간 켜 두면 전기세가 얼마나 나오나요?</h3>
+  <p>2026년 4분기 주택용 저압 요금 1구간(151.0원/kWh) 기준으로 공개 소비전력 16~22W인 2베이 모델은 월 1,773~2,348원, 32~50W인 4베이 모델은 월 3,524~5,414원입니다. 3구간이면 2베이 4,252~5,631원, 4베이 8,448~12,985원까지 올라갑니다. HDD 절전 모드를 켜면 하드디스크가 대기 상태(4~6W대)로 내려가 전기세를 줄일 수 있습니다.</p>
+  <h3>하드디스크는 아무거나 꽂아도 되나요?</h3>
+  <p>제조사가 호환 목록을 따로 안내하므로 구매 전에 확인하는 편이 안전합니다(특히 시놀로지는 호환 드라이브 목록 확인을 권장). ipTIME은 3.5인치·2.5인치 SATA HDD 가운데 CMR 기록방식을 권장합니다. NAS는 24시간 돌아가므로 일반 데스크탑용보다 NAS용 하드디스크(Seagate IronWolf, WD Red 등)가 진동·발열·내구 면에서 유리하고, RAID를 구성하면 같은 용량·같은 모델로 맞추는 것이 좋습니다.</p>
+
+  <nav class="related" aria-label="관련 글">
+  <h2>관련 글</h2>
+  <ul>
+    <li><a href="2026-12-22-external-ssd-speed-guide.html">외장 SSD 속도 비교 — USB 3.2 Gen2(10Gbps)·Gen2x2(20Gbps)·썬더볼트 실측 전송 시간과 용량 선택</a></li>
+    <li><a href="2026-12-17-ssd-capacity-500gb-1tb-2tb.html">SSD 용량 선택 — 500GB·1TB·2TB, GB당 단가 187원~630원과 TBW로 고르기</a></li>
+    <li><a href="2026-12-19-wifi-router-speed-guide.html">와이파이 공유기 속도·커버리지 비교 — 회선별 병목, 평수별 단일 vs 메시, 속도 저하 점검</a></li>
+    <li><a href="2026-12-15-power-bank-charge-count.html">보조배터리 충전 횟수 — 5,000mAh 1회, 10,000mAh 2회, 30,000mAh 6회</a></li>
+    <li><a href="2026-12-17-usb-c-charger-wattage.html">USB-C 충전기 몇 W 사야 하나 — 폰 25W·노트북 65W, 하나로 충전할 때 합산</a></li>
+    <li><a href="2026-12-29-webcam-resolution-fps-guide.html">웹캠 해상도·프레임·화각 선택 기준 — 720p·1080p·4K와 30·60fps, 화각(°FOV)·자동초점·마이크, USB 2.0·3.0 대역폭 계산, 2026-12-29 8종</a></li>
+  </ul>
+  </nav>
+</article>
+</main>
+<footer>
+  <p><a href="../about.html">사이트 소개</a> · <a href="../contact.html">문의</a> · <a href="../privacy.html">개인정보처리방침</a></p>
+  <p>이 사이트의 일부 링크는 애드픽 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
+</footer>
+</body>
+</html>
